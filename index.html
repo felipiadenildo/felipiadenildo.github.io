@@ -3,1161 +3,642 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Felipi Sousa</title>
-<meta name="description" content="Felipi Sousa, Computer Engineer (USP). Software development, process automation, and computer vision. Résumé, experience, and cover letter, all on one page.">
+<title>Felipi Sousa, Computer Engineer: Software, Data &amp; AI Automation</title>
+<meta name="description" content="Felipi Sousa, Computer Engineer (University of São Paulo, 2026). Three years automating banking operations at BTG Pactual, data pipelines on GCP at HVAR Consulting, and a computer vision thesis. Python, SQL, AWS, GCP.">
 <link rel="canonical" href="https://felipiadenildo.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Felipi Sousa">
-<meta property="og:description" content="Computer Engineer (USP). Software development, process automation, and computer vision.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Felipi Sousa, Computer Engineer: Software, Data &amp; AI Automation">
+<meta property="og:description" content="Computer Engineer (USP, 2026). Three years automating banking operations at BTG Pactual; data pipelines on GCP; computer vision thesis. Python, SQL, AWS, GCP.">
 <meta property="og:url" content="https://felipiadenildo.github.io/">
-<meta property="og:image" content="https://felipiadenildo.github.io/assets/retrato.jpg">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>%F0%9F%90%BE</text></svg>">
+<meta property="og:image" content="https://felipiadenildo.github.io/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Felipi Adenildo Soares Sousa, Computer Engineer, USP. Software, Data &amp; AI Automation.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+<link rel="alternate" type="application/atom+xml" title="Felipi's Notebook" href="https://felipiadenildo.github.io/blog/feed.xml">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%23a8321f'/><text x='50' y='70' font-family='Georgia,serif' font-size='62' fill='white' text-anchor='middle'>F</text></svg>">
+<script>
+  /* Language and theme are set before first paint, so the page never flashes the wrong one.
+     Language: the saved choice, else the browser's (pt* gets Portuguese). */
+  (function(){
+    var r = document.documentElement, l = null, t = null;
+    try{ l = localStorage.getItem('felipi-site-lang'); t = localStorage.getItem('felipi-site-theme'); }catch(e){}
+    if(l !== 'pt' && l !== 'en'){ l = /^pt\b/i.test(navigator.language || '') ? 'pt' : 'en'; }
+    r.setAttribute('data-lang', l); r.setAttribute('lang', l === 'pt' ? 'pt-BR' : 'en');
+    if(t === 'dark' || t === 'light'){ r.setAttribute('data-theme', t); }
+  })();
+</script>
+<!-- Structured data: the same facts as the visible page, so search engines and AI
+     assistants that summarize the page read the same thing a visitor does. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Felipi Adenildo Soares Sousa",
+  "@type": "ProfilePage",
   "url": "https://felipiadenildo.github.io/",
-  "image": "https://felipiadenildo.github.io/assets/retrato.jpg",
-  "jobTitle": "Computer Engineer",
-  "email": "mailto:felipiadenildo@gmail.com",
-  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidade de São Paulo" },
-  "sameAs": [
-    "https://www.linkedin.com/in/felipiadenildo/",
-    "https://github.com/felipiadenildo",
-    "https://www.instagram.com/felipiadenildo/"
-  ]
+  "dateModified": "2026-12-03",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://felipiadenildo.github.io/#person",
+    "name": "Felipi Adenildo Soares Sousa",
+    "alternateName": "Felipi Sousa",
+    "jobTitle": "Computer Engineer",
+    "description": "Computer Engineer (University of São Paulo, 2026). Three years automating middle-office operations at BTG Pactual; data pipelines on GCP at HVAR Consulting; computer vision undergraduate thesis.",
+    "image": "https://felipiadenildo.github.io/assets/retrato.jpg",
+    "email": "mailto:felipiadenildo@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "São Carlos", "addressRegion": "SP", "addressCountry": "BR" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Universidade de São Paulo (USP)" }
+    ],
+    "knowsAbout": ["Python", "SQL", "TypeScript", "AWS", "Google Cloud Platform", "ETL pipelines", "Power BI", "Process automation", "Computer vision"],
+    "knowsLanguage": ["pt-BR", "en", "es"],
+    "sameAs": [
+      "https://www.linkedin.com/in/felipiadenildo/",
+      "https://github.com/felipiadenildo",
+      "https://felipiadenildo.github.io/blog/"
+    ]
+  }
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;700&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
 <style>
   :root{
-    /* Light palette reworked 08/09/2026 — warmer "paper" tone instead of a clinical
-       cool off-white, inspired by site-izadora's approach (warm canvas, semantic
-       tokens, contrast-checked pairs) without copying its exact hues — accent stays
-       the arch red extracted from the EESC banner photo, since that's tied to this
-       site specifically. Previous values: --paper #f0f1ee, --ink #16160f,
-       --ink-soft #55564d, --ink-faint #8a8b80, --line #d3d4cc. */
-    --paper: #f6f2ea; --paper-raised: #fffdf8; --ink: #211e17; --ink-soft: #5c5749;
-    --ink-faint: #8f8873; --line: #ddd3bd; --tag-bg-hover: #211e17; --tag-fg-hover: #f6f2ea;
-    --focus-ring: #211e17;
-    --accent: #a8321f;
-    --topbar-bg: rgba(246,242,234,0.78);
+    --bg: #f7f5f0; --fg: #1d1b17; --muted: #5f5a4f; --faint: #8a8475; --line: #e3ddd1;
+    --accent: #a8321f; --bar: rgba(247,245,240,0.92);
     color-scheme: light dark;
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
-      --paper: #131310; --paper-raised: #1b1b17; --ink: #eeeee6; --ink-soft: #a8a99c;
-      --ink-faint: #75766b; --line: #33342c; --tag-bg-hover: #eeeee6; --tag-fg-hover: #131310;
-      --focus-ring: #eeeee6;
-      /* EXPERIMENTAL — was #d97a68, see note above. */
-      --accent: #e08a6e;
-      --topbar-bg: rgba(19,19,16,0.78);
+      --bg: #141412; --fg: #ecebe5; --muted: #aaa89c; --faint: #7c7a70; --line: #2d2c28;
+      --accent: #e8957a; --bar: rgba(20,20,18,0.92);
     }
   }
-  /* manual override via the sun/moon toggle wins in both directions */
   :root[data-theme="dark"]{
-    --paper: #131310; --paper-raised: #1b1b17; --ink: #eeeee6; --ink-soft: #a8a99c;
-    --ink-faint: #75766b; --line: #33342c; --tag-bg-hover: #eeeee6; --tag-fg-hover: #131310;
-    --focus-ring: #eeeee6; --accent: #e08a6e;
-    --topbar-bg: rgba(19,19,16,0.78);
+    --bg: #141412; --fg: #ecebe5; --muted: #aaa89c; --faint: #7c7a70; --line: #2d2c28;
+    --accent: #e8957a; --bar: rgba(20,20,18,0.92);
   }
-  body{ transition: background-color 0.2s ease, color 0.2s ease; }
   *{ box-sizing: border-box; }
   html, body{ margin: 0; padding: 0; }
+  html{ scroll-padding-top: 5rem; }
   @media (prefers-reduced-motion: no-preference){ html{ scroll-behavior: smooth; } }
   body{
-    background: var(--paper); color: var(--ink);
-    font-family: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-    -webkit-font-smoothing: antialiased; min-height: 100vh;
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.65 "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums;
   }
-  .wrap{ display: flex; justify-content: center; padding: 0 1.5rem 4rem; }
-  .sheet{ width: 100%; max-width: 40rem; }
+  a{ color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+     text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); }
+  a:hover{ text-decoration-color: currentColor; }
+  a:focus-visible, button:focus-visible, summary:focus-visible{ outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  .skip{ position: absolute; left: -999px; top: 0.5rem; background: var(--fg); color: var(--bg); padding: 0.4rem 0.8rem; z-index: 50; }
+  .skip:focus{ left: 0.5rem; }
 
-  .topbar{
-    position: fixed; top: 0; left: 0; right: 0; z-index: 20;
-    display: flex; justify-content: space-between; align-items: center;
-    padding: 1.1rem 1.2rem; pointer-events: none;
-    background: var(--topbar-bg);
-    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-    transition: transform 0.25s ease, background-color 0.2s ease;
-  }
-  .topbar.nav-hidden{ transform: translateY(-100%); }
-  .topbar > *{ pointer-events: auto; }
-  /* Minha História / Listas: visible for context, deliberately not links. Blog links to /blog/.
-     Pages still exist at their URLs (noindex'd), just not promoted from here. */
-  .sitenav{
-    display: flex; gap: 1.1rem; list-style: none; margin: 0; padding: 0;
-    font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.76rem; letter-spacing: 0.03em;
-  }
-  .sitenav .current{ color: var(--ink); border-bottom: 1px solid var(--accent); padding-bottom: 0.2rem; }
-  .sitenav .disabled{ color: var(--ink-faint); cursor: default; }
-  .sitenav a{ color: var(--ink-soft); text-decoration: none; }
-  .sitenav a:hover{ color: var(--ink); border-bottom: 1px solid var(--accent); }
-  @media (max-width: 30rem){ .sitenav{ display: none; } }
-  .langtoggle{
-    display: flex; border: 1px solid var(--ink); border-radius: 3px; overflow: hidden;
-    font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.72rem; letter-spacing: 0.04em;
-    background: var(--paper-raised);
-  }
-  .langtoggle button{
-    appearance: none; border: none; background: transparent; color: var(--ink-soft);
-    padding: 0.4rem 0.65rem; cursor: pointer; font: inherit; letter-spacing: inherit;
-  }
+  /* ---- top bar: section links and the two toggles, nothing else ---- */
+  .topbar{ position: sticky; top: 0; z-index: 20; background: var(--bar);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .tb-in{ max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; height: 3.25rem; display: flex; align-items: center; gap: 1.5rem; }
+  .tb-nav{ display: flex; gap: 1.5rem; min-width: 0; overflow-x: auto; scrollbar-width: none; font-size: 0.9rem; }
+  .tb-nav::-webkit-scrollbar{ display: none; }
+  .tb-nav a{ color: var(--muted); text-decoration: none; white-space: nowrap; padding: 0.2rem 0; border-bottom: 1px solid transparent; }
+  .tb-nav a:hover{ color: var(--fg); }
+  .tb-nav a.active{ color: var(--fg); border-bottom-color: var(--accent); }
+  .tb-right{ margin-left: auto; display: flex; align-items: center; gap: 0.75rem; flex: none; }
+  .langtoggle{ display: flex; font-size: 0.82rem; }
+  .langtoggle button{ appearance: none; border: 0; background: none; color: var(--faint); padding: 0.2rem 0.3rem; cursor: pointer; font: inherit; }
+  .langtoggle button + button::before{ content: "/"; color: var(--line); margin-right: 0.45rem; }
   html[data-lang="pt"] .langtoggle button[data-set="pt"],
-  html[data-lang="en"] .langtoggle button[data-set="en"]{ background: var(--ink); color: var(--paper-raised); }
-
-  .topbar-controls{ display: flex; gap: 0.7rem; align-items: center; }
-  .theme-toggle-btn{
-    appearance: none; background: none; border: none; padding: 0;
-    width: 28px; height: 28px; position: relative;
-    display: flex; align-items: center; justify-content: center; cursor: pointer;
-    color: var(--ink-soft);
-  }
-  .theme-toggle-btn:hover{ color: var(--ink); }
-  .theme-toggle-btn:focus-visible{ outline: 2px solid var(--focus-ring); outline-offset: 2px; border-radius: 50%; }
-  .theme-toggle-btn svg{
-    width: 17px; height: 17px; position: absolute; stroke: currentColor;
-  }
-  /* Smooth crossfade + rotate between the two icons, guarded for reduced motion. */
-  .theme-toggle-btn .icon-moon{ opacity: 0; transform: rotate(-90deg) scale(0.6); }
-  html[data-theme="dark"] .theme-toggle-btn .icon-sun{ opacity: 0; transform: rotate(90deg) scale(0.6); }
-  html[data-theme="dark"] .theme-toggle-btn .icon-moon{ opacity: 1; transform: rotate(0) scale(1); }
-  html[data-theme="light"] .theme-toggle-btn .icon-sun{ opacity: 1; transform: rotate(0) scale(1); }
-  html[data-theme="light"] .theme-toggle-btn .icon-moon{ opacity: 0; transform: rotate(-90deg) scale(0.6); }
+  html[data-lang="en"] .langtoggle button[data-set="en"]{ color: var(--fg); font-weight: 600; }
+  .theme{ appearance: none; border: 0; background: none; color: var(--muted); width: 28px; height: 28px; display: grid; place-items: center; cursor: pointer; padding: 0; }
+  .theme:hover{ color: var(--fg); }
+  .theme svg{ width: 17px; height: 17px; grid-area: 1/1; stroke: currentColor; }
+  .theme .icon-moon{ opacity: 0; }
+  html[data-theme="dark"] .theme .icon-sun{ opacity: 0; }
+  html[data-theme="dark"] .theme .icon-moon{ opacity: 1; }
   @media (prefers-color-scheme: dark){
-    html:not([data-theme="light"]) .theme-toggle-btn .icon-sun{ opacity: 0; transform: rotate(90deg) scale(0.6); }
-    html:not([data-theme="light"]) .theme-toggle-btn .icon-moon{ opacity: 1; transform: rotate(0) scale(1); }
+    html:not([data-theme="light"]) .theme .icon-sun{ opacity: 0; }
+    html:not([data-theme="light"]) .theme .icon-moon{ opacity: 1; }
   }
-  @media (prefers-reduced-motion: no-preference){
-    .theme-toggle-btn svg{ transition: opacity 0.35s ease, transform 0.35s ease; }
-  }
-
-  /* top banner: EESC gate photo, full width of the sheet, breaks the usual side padding.
-     Border/rounding lives on the <img> itself, not the <figure>, so the caption below
-     never reads as boxed-in. */
-  .hero-banner{ margin: 0 -1.5rem 2.4rem; }
-  .hero-banner img{
-    width: 100%; height: 15rem; object-fit: cover; object-position: center 65%;
-    display: block; filter: saturate(0.85);
-  }
-  .hero-banner figcaption{
-    text-align: right;
-    font-family: "IBM Plex Mono", monospace; font-size: 0.7rem; color: var(--ink-faint);
-    letter-spacing: 0.02em; padding: 0.6rem 1.5rem 0;
-  }
-  @media (min-width: 43rem){
-    .wrap{ padding-top: clamp(2.5rem, 6vw, 6.5rem); }
-    .hero-banner{ margin: 0 0 2.4rem; }
-    .hero-banner img{ border-radius: 8px; border: 1px solid var(--line); }
-    .hero-banner figcaption{ padding: 0.6rem 0.1rem 0; }
-  }
-  @media (max-width: 42.99rem){ .hero-banner{ margin-top: 3.6rem; } }
-
-  .eyebrow{
-    font-family: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
-    font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase;
-    color: var(--ink-soft); margin: 0 0 1.1rem;
-  }
-  h1{
-    font-family: "Newsreader", ui-serif, Georgia, "Times New Roman", serif;
-    font-weight: 500; font-size: clamp(2.1rem, 5.4vw, 3.15rem);
-    line-height: 1.08; letter-spacing: -0.01em; margin: 0 0 0.85rem; text-wrap: balance;
-  }
-  .tagline{ margin: 0 0 2.4rem; max-width: 34rem; }
-  .tagline p{
-    font-family: "Newsreader", ui-serif, Georgia, serif;
-    font-style: italic; font-weight: 400; font-size: clamp(1.05rem, 2.3vw, 1.28rem);
-    line-height: 1.55; color: var(--ink-soft); margin: 0; text-wrap: balance;
-  }
-  .tagline cite{
-    display: block; font-style: normal; text-align: left;
-    font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.78rem;
-    letter-spacing: 0.03em; color: var(--ink-faint); margin-top: 0.7rem;
-  }
-  .rule{ border: none; border-top: 1px solid var(--line); margin: 0 0 1.9rem; }
-
-  .section-nav{
-    display: flex; flex-wrap: wrap; justify-content: center; text-align: center; gap: 0.3em 0;
-    font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.74rem;
-    letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 2.6rem;
-  }
-  .section-nav a{ color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid transparent; }
-  .section-nav a:hover, .section-nav a:focus-visible{ color: var(--ink); border-bottom-color: var(--accent); }
-  .section-nav .sep{ color: var(--ink-faint); margin: 0 0.55em; }
-
-  .links{ display: flex; flex-wrap: wrap; gap: 0.65rem; margin: 0; padding: 0; list-style: none; }
-  .links a{
-    display: inline-flex; align-items: center; gap: 0.4em;
-    font-family: "IBM Plex Sans", sans-serif; font-size: 0.86rem; font-weight: 500;
-    color: var(--ink); text-decoration: none; border: 1px solid var(--ink);
-    border-radius: 2px; padding: 0.5rem 0.9rem; transition: background-color 0.15s ease, color 0.15s ease;
-  }
-  .links a:hover, .links a:focus-visible{ background: var(--tag-bg-hover); color: var(--tag-fg-hover); }
-  .links a:focus-visible{ outline: 2px solid var(--focus-ring); outline-offset: 2px; }
-  .links a .arrow{ font-family: "IBM Plex Mono", monospace; font-size: 0.82em; }
-
-  section{ margin: 0 0 3.4rem; }
-  section > h2{
-    font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.72rem;
-    letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-soft);
-    margin: 0 0 1.3rem; padding-top: 1.9rem; border-top: 1px solid var(--line);
-  }
-  .prose img.portrait{
-    float: left; width: 10rem; height: auto; margin: 0.2rem 1.5rem 0.9rem 0;
-    border-radius: 4px; border: 1px solid var(--line); object-fit: cover;
-  }
-  @media (max-width: 28rem){ .prose img.portrait{ float: none; display: block; margin: 0 0 1.2rem; width: 8rem; } }
-  .prose{ overflow: auto; } /* contain the float so section spacing below is correct */
-  .prose p{
-    font-family: "Newsreader", ui-serif, Georgia, serif; font-size: 1.05rem;
-    line-height: 1.68; color: var(--ink); margin: 0 0 1.05rem;
-  }
-  .prose p:last-child{ margin-bottom: 0; }
-
-  .cards{ display: flex; flex-direction: column; gap: 1rem; }
-  .card{ background: var(--paper-raised); border: 1px solid var(--line); border-radius: 6px; padding: 1.2rem 1.3rem; display: flex; flex-direction: column; }
-  .card h3{ font-family: "Newsreader", ui-serif, Georgia, serif; font-weight: 600; font-size: 1.08rem; margin: 0 0 0.4rem; color: var(--ink); }
-  .card .kicker{ font-family: "IBM Plex Mono", monospace; font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-faint); margin: 0 0 0.35rem; }
-  .card p:not(.kicker){ font-family: "IBM Plex Sans", sans-serif; font-size: 0.87rem; line-height: 1.58; color: var(--ink-soft); margin: 0 0 0.8rem; }
-  .card a{ font-family: "IBM Plex Mono", monospace; font-size: 0.74rem; letter-spacing: 0.02em; color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; align-self: flex-start; }
-  .card a:hover{ opacity: 0.75; }
-  @media (prefers-reduced-motion: no-preference){
-    .card{ transition: transform 0.2s ease, box-shadow 0.2s ease; }
-    .card:hover{ transform: translateY(-2px); box-shadow: 0 6px 16px -8px rgba(0,0,0,0.25); }
+  @media (max-width: 40rem){ .tb-in{ padding: 0 1rem; gap: 1rem; } }
+  @media (max-width: 56rem){
+    .tb-nav{ gap: 1.1rem; font-size: 0.85rem; padding-right: 1.5rem;
+      -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); }
   }
 
-  /* gentle reveal-on-scroll for sections: only engages once JS confirms it can also
-     add the "in-view" class back (see script at the end of body) — this way a section
-     never gets stuck invisible if JS fails to load or is disabled. Skipped entirely
-     for reduced-motion users too. */
-  @media (prefers-reduced-motion: no-preference){
-    html.js-reveal section{ opacity: 0; transform: translateY(10px); transition: opacity 0.5s ease, transform 0.5s ease; }
-    html.js-reveal section.in-view{ opacity: 1; transform: translateY(0); }
+  /* ---- page: profile column + content ---- */
+  .layout{ max-width: 72rem; margin: 0 auto; padding: 3rem 1.5rem 3rem;
+    display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 4.5rem; }
+  .profile{ align-self: start; }
+  .profile{ position: sticky; top: calc(3.25rem + 1px + 3rem); }
+  .content{ max-width: 50rem; min-width: 0; }
+  @media (max-width: 56rem){
+    .layout{ grid-template-columns: 1fr; gap: 2.2rem; padding: 1.6rem 1rem 2.5rem; }
+    .profile{ position: static !important; display: grid; grid-template-columns: 6.5rem 1fr; column-gap: 1.2rem; }
+    .profile .photo{ grid-row: span 4; width: 6.5rem; margin: 0; }
+    .profile .plinks{ grid-column: 1 / -1; }
+    .profile .plinks{ display: flex; flex-wrap: wrap; gap: 0.2rem 1.2rem; }
   }
 
-  /* experience / education / leadership entries */
-  .exp-list{ display: flex; flex-direction: column; gap: 1.9rem; }
-  .exp-item .exp-meta{
-    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.4rem 1rem;
-    font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.72rem;
-    letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-faint); margin: 0 0 0.55rem;
-  }
-  .exp-item .exp-role{
-    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.2rem 1rem;
-    font-family: "Newsreader", ui-serif, Georgia, serif; font-weight: 600; font-size: 1.05rem;
-    color: var(--ink); margin: 0 0 0.35rem;
-  }
-  .exp-item .exp-role .place{
-    font-family: "IBM Plex Sans", sans-serif; font-weight: 400; font-style: italic;
-    font-size: 0.85rem; color: var(--ink-soft); align-self: flex-end;
-  }
-  .exp-item .exp-dept{
-    font-family: "IBM Plex Sans", sans-serif; font-size: 0.85rem; color: var(--ink-soft);
-    margin: 0 0 0.55rem;
-  }
-  .exp-item .exp-role:last-child, .exp-item .exp-dept:last-child{ margin-bottom: 0; }
-  .exp-bullets{ margin: 0; padding-left: 1.15em; }
-  .exp-bullets li{
-    font-family: "IBM Plex Sans", sans-serif; font-size: 0.87rem; line-height: 1.62;
-    color: var(--ink-soft); margin: 0 0 0.45rem;
-  }
-  .exp-bullets li:last-child{ margin-bottom: 0; }
-  .exp-bullets a, .exp-sub a{ color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
-  .exp-bullets a:hover, .exp-sub a:hover{ opacity: 0.75; }
-  /* accordion: only the header row (institution/role/dates/place) shows by
-     default; the whole row is the click target, chevron signals there's
-     more. Native <details>/<summary> — works without JS, keyboard- and
-     screen-reader-friendly out of the box, degrades to "just shows the
-     content" if CSS fails rather than hiding it. */
-  .accordion{ border: none; }
-  .accordion-toggle{
-    list-style: none; cursor: pointer; display: flex; align-items: flex-start;
-    justify-content: space-between; gap: 0.8rem;
-  }
-  .accordion-toggle::-webkit-details-marker{ display: none; }
-  .accordion-toggle:focus-visible{ outline: 2px solid var(--focus-ring); outline-offset: 2px; border-radius: 3px; }
-  .accordion-head{ flex: 1; min-width: 0; }
-  .accordion-toggle .chevron{
-    width: 13px; height: 13px; stroke: var(--ink-faint); stroke-width: 2.2; fill: none;
-    flex: none; margin-top: 0.3rem;
-  }
-  .accordion-toggle:hover .chevron{ stroke: var(--ink); }
-  @media (prefers-reduced-motion: no-preference){
-    .accordion-toggle .chevron{ transition: transform 0.25s ease, stroke 0.15s ease; }
-    .accordion-body{ animation: sweep 0.25s ease-in-out; }
-    @keyframes sweep{ 0%{ opacity: 0; transform: translateY(-6px); } 100%{ opacity: 1; transform: translateY(0); } }
-  }
-  .accordion[open] .accordion-toggle .chevron{ transform: rotate(180deg); stroke: var(--accent); }
-  .accordion-body{ padding-top: 0.8rem; }
-  .accordion-body .exp-bullets{ margin-top: 0; }
+  .photo{ width: 8rem; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 4px; display: block; margin: 0 0 1.1rem; }
+  h1{ font-family: "Newsreader", ui-serif, Georgia, serif; font-weight: 500; font-size: 1.6rem; line-height: 1.15; margin: 0 0 0.45rem; letter-spacing: -0.01em; }
+  .role{ font-size: 0.92rem; color: var(--muted); margin: 0 0 0.2rem; line-height: 1.5; }
+  .role strong{ color: var(--fg); font-weight: 600; }
+  .plinks{ list-style: none; margin: 0.9rem 0 0; padding: 0; font-size: 0.9rem; }
+  .plinks li{ margin: 0 0 0.15rem; color: var(--muted); }
 
-  /* standalone "read more" affordance (no header row to click, just prose) —
-     a plain +/× circle reads as "expand" without needing translated text */
-  .readmore-toggle{
-    display: inline-flex; align-items: center; justify-content: center;
-    float: right; clear: right;
-    width: 1.7rem; height: 1.7rem; margin: 0.2rem 0 0.6rem 1rem;
-    border: 1px solid var(--line); border-radius: 50%;
-    color: var(--ink-soft); background: none;
-  }
-  .readmore-toggle:hover{ color: var(--ink); border-color: var(--ink-faint); }
-  .readmore-toggle .plus-icon{
-    width: 12px; height: 12px; stroke: currentColor; stroke-width: 2; fill: none;
-  }
-  @media (prefers-reduced-motion: no-preference){
-    .readmore-toggle .plus-icon{ transition: transform 0.25s ease; }
-  }
-  .accordion[open] > .readmore-toggle .plus-icon{ transform: rotate(45deg); }
+  /* ---- sections ---- */
+  section{ margin: 0 0 3rem; }
+  h2{ font-size: 1.15rem; font-weight: 600; margin: 0 0 1.2rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--line); }
+  .about p{ font-size: 1.04rem; margin: 0 0 0.9rem; max-width: 44rem; }
 
-  /* BTG grouped under one company header, with a small timeline for the 3 roles */
-  .corp-timeline{ position: relative; padding-left: 1.6rem; margin-top: 1.1rem; }
-  .corp-timeline::before{
-    content: ""; position: absolute; left: 0.3rem; top: 0.6rem; bottom: 0.3rem;
-    width: 2px; background: var(--line); transform: translateX(-50%);
-  }
-  .corp-entry{ position: relative; padding-bottom: 1.6rem; }
-  .corp-entry:last-child{ padding-bottom: 0; }
-  .corp-entry::before{
-    content: ""; position: absolute; left: calc(0.3rem - 1.6rem); top: 0.5rem;
-    width: 0.4rem; height: 0.4rem; border-radius: 50%;
-    background: var(--line); transform: translateX(-50%);
-  }
+  /* entries: title and dates on one line, dates right-aligned (the résumé convention) */
+  .entries{ display: flex; flex-direction: column; gap: 1.6rem; }
+  .head{ display: flex; justify-content: space-between; align-items: baseline; gap: 0.3rem 1.2rem; flex-wrap: wrap; }
+  .head h3, .head h4{ margin: 0; font-size: 1rem; font-weight: 600; line-height: 1.4; }
+  .head h3 a{ color: var(--fg); }
+  .date{ font-size: 0.86rem; color: var(--faint); white-space: nowrap; }
+  .org{ font-size: 0.94rem; color: var(--muted); margin: 0.05rem 0 0.45rem; }
+  .entry ul{ margin: 0; padding-left: 1.1em; }
+  .entry li, .entry p.desc{ font-size: 0.95rem; line-height: 1.6; color: var(--fg); margin: 0 0 0.3rem; }
+  .entry li::marker{ color: var(--faint); }
+  .entry li:last-child, .entry p.desc:last-child{ margin-bottom: 0; }
+  .tools{ font-size: 0.84rem; color: var(--faint); margin: 0.45rem 0 0; }
 
-  /* tech tags at the end of an expanded entry */
-  .tech-stack{
-    display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.9rem;
-    padding-top: 0.8rem; border-top: 1px dashed var(--line);
-  }
-  .tech-stack .tech-tag{
-    font-family: "IBM Plex Mono", monospace; font-size: 0.68rem; letter-spacing: 0.03em;
-    color: var(--ink-soft); background: var(--paper); border: 1px solid var(--line);
-    border-radius: 3px; padding: 0.22rem 0.55rem;
-  }
-  .exp-sub{ margin: 0.5rem 0 0 0; padding-left: 1.15em; }
-  .exp-sub li{ font-family: "IBM Plex Sans", sans-serif; font-size: 0.83rem; color: var(--ink-soft); margin: 0 0 0.3rem; }
+  .roles{ display: flex; flex-direction: column; gap: 1.2rem; margin-top: 0.8rem; padding-left: 1rem; border-left: 1px solid var(--line); }
 
-  /* skills as a numbered index (table-of-contents feel): category label with
-     a running number, values flowing as text separated by a middle dot (the
-     same separator the section-nav already uses) — tools used daily get a
-     slightly darker ink, no bold, no borders, no boxes. */
-  .skills-list{
-    display: grid; grid-template-columns: minmax(9.5rem, max-content) 1fr;
-    column-gap: 1.4rem; row-gap: 0.9rem; margin: 1.1rem 0 0;
-    counter-reset: skillcat;
-  }
-  .skills-list dt{
-    counter-increment: skillcat;
-    font-family: "IBM Plex Mono", monospace; font-size: 0.7rem; letter-spacing: 0.06em;
-    text-transform: uppercase; color: var(--ink-faint); padding-top: 0.2rem; margin: 0;
-  }
-  .skills-list dt::before{
-    content: counter(skillcat, decimal-leading-zero) " \00b7 ";
-  }
-  .skills-list dd{
-    font-family: "IBM Plex Sans", sans-serif; font-size: 0.86rem; color: var(--ink-soft);
-    line-height: 1.85; margin: 0;
-  }
-  .skills-list dd .sep{ color: var(--ink-faint); padding: 0 0.45em; }
-  .skill-core{ color: var(--ink); }
-  @media (max-width: 30rem){
-    .skills-list{ grid-template-columns: 1fr; row-gap: 0.4rem; }
-    .skills-list dt{ padding-top: 0.9rem; border-top: 1px solid var(--line); }
-    .skills-list dt:first-child{ border-top: none; padding-top: 0; }
-  }
+  details.more{ margin-top: 0.5rem; }
+  details.more summary{ cursor: pointer; font-size: 0.9rem; color: var(--accent); }
+  details.more ul{ margin-top: 0.5rem; }
+  details.more li{ font-size: 0.88rem; color: var(--muted); }
 
-  .cv-options{ display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-  @media (max-width: 34rem){ .cv-options{ grid-template-columns: 1fr; } }
-  .cv-card{ border: 1px solid var(--ink); border-radius: 6px; padding: 1.2rem 1.3rem; }
-  .cv-card h3{ font-family: "IBM Plex Sans", sans-serif; font-weight: 600; font-size: 0.95rem; margin: 0 0 0.4rem; }
-  .cv-card p{ font-family: "IBM Plex Sans", sans-serif; font-size: 0.83rem; color: var(--ink-soft); line-height: 1.55; margin: 0 0 1rem; }
-  .cv-card a.download{
-    display: inline-flex; align-items: center; gap: 0.4em; font-size: 0.83rem; font-weight: 500;
-    color: var(--paper-raised); background: var(--ink); text-decoration: none;
-    border-radius: 3px; padding: 0.5rem 0.85rem; font-family: "IBM Plex Sans", sans-serif; transition: opacity 0.15s ease;
-  }
-  .cv-card a.download:hover{ opacity: 0.82; }
+  /* compact list: awards */
+  .list{ list-style: none; margin: 0; padding: 0; }
+  .list li{ padding: 0.55rem 0; border-bottom: 1px solid var(--line); }
+  .list li:first-child{ padding-top: 0; }
+  .list li:last-child{ border-bottom: 0; }
+  .list p{ margin: 0.15rem 0 0; font-size: 0.92rem; color: var(--muted); }
 
-  .contact-section h2{ margin-bottom: 1.1rem; }
+  /* skills: label + plain list, one line per group */
+  .skills{ display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 0.45rem 1.5rem; margin: 0; }
+  .skills dt{ font-size: 0.92rem; font-weight: 600; }
+  .skills dd{ margin: 0; font-size: 0.94rem; color: var(--muted); }
+  @media (max-width: 36rem){ .skills{ grid-template-columns: 1fr; gap: 0; } .skills dd{ margin-bottom: 0.6rem; } }
 
-  footer{
-    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
-    flex-wrap: wrap; padding-top: 1.6rem; border-top: 1px solid var(--line);
-    font-family: "IBM Plex Sans", sans-serif; font-size: 0.78rem; color: var(--ink-faint);
-  }
-  footer .status{ font-style: italic; font-family: "Newsreader", serif; font-size: 0.86rem; color: var(--ink-soft); }
+  footer{ border-top: 1px solid var(--line); padding-top: 1rem; font-size: 0.84rem; color: var(--faint);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
 
   [data-lang-el]{ display: none; }
-  html[data-lang="pt"] [data-lang-el="pt"]{ display: revert; }
+  html[data-lang="pt"] [data-lang-el="pt"],
   html[data-lang="en"] [data-lang-el="en"]{ display: revert; }
   html[data-lang="pt"] span[data-lang-el="pt"],
   html[data-lang="en"] span[data-lang-el="en"]{ display: inline; }
 
-  .paw-trail{
-    position: fixed; bottom: 2rem; left: -4rem; z-index: 999;
-    font-size: 1.7rem; letter-spacing: 0.6rem; pointer-events: none;
-    animation: paw-walk 3.4s ease-in-out forwards; opacity: 0;
+  @media print{
+    .topbar, .skip{ display: none !important; }
+    .layout{ display: block; padding: 0; max-width: none; }
+    .profile{ position: static; margin-bottom: 1.5rem; }
+    .photo{ width: 5rem; }
+    body{ background: #fff; color: #000; font-size: 10.5pt; }
+    a{ color: #000; }
+    details.more > ul{ display: block; }
+    .entry, .list li{ break-inside: avoid; }
   }
-  @keyframes paw-walk{
-    0%{ opacity: 0; transform: translateX(0); }
-    8%{ opacity: 1; }
-    88%{ opacity: 1; }
-    100%{ opacity: 0; transform: translateX(112vw); }
-  }
-  @media (prefers-reduced-motion: reduce){ .paw-trail{ display: none; } }
 </style>
 </head>
 <body>
-  <div class="topbar">
-    <ul class="sitenav" aria-label="Páginas do site / Site pages">
-      <li><span class="current"><span data-lang-el="pt">Início</span><span data-lang-el="en">Home</span></span></li>
-      <li><span class="disabled" aria-disabled="true"><span data-lang-el="pt">Minha História</span><span data-lang-el="en">My Story</span></span></li>
-      <li><a href="/blog/">Blog</a></li>
-      <li><span class="disabled" aria-disabled="true"><span data-lang-el="pt">Listas</span><span data-lang-el="en">Lists</span></span></li>
-    </ul>
-    <div class="topbar-controls">
-      <button type="button" id="theme-toggle" class="theme-toggle-btn" aria-label="Alternar tema claro/escuro / Toggle light/dark theme">
+<a class="skip" href="#conteudo"><span data-lang-el="pt">Pular para o conteúdo</span><span data-lang-el="en">Skip to content</span></a>
+
+<header class="topbar">
+  <div class="tb-in">
+    <nav class="tb-nav" aria-label="Seções / Sections">
+      <a href="#sobre"><span data-lang-el="pt">Sobre</span><span data-lang-el="en">About</span></a>
+      <a href="#competencias"><span data-lang-el="pt">Competências</span><span data-lang-el="en">Skills</span></a>
+      <a href="#experiencia"><span data-lang-el="pt">Experiência</span><span data-lang-el="en">Experience</span></a>
+      <a href="#formacao"><span data-lang-el="pt">Formação</span><span data-lang-el="en">Education</span></a>
+      <a href="#pesquisa"><span data-lang-el="pt">Pesquisa e projetos</span><span data-lang-el="en">Research and projects</span></a>
+      <a href="#atividades"><span data-lang-el="pt">Extensão</span><span data-lang-el="en">Service</span></a>
+      <a href="#premios"><span data-lang-el="pt">Prêmios</span><span data-lang-el="en">Awards</span></a>
+    </nav>
+    <div class="tb-right">
+      <div class="langtoggle" role="group" aria-label="Idioma / Language">
+        <button type="button" data-set="pt">PT</button><button type="button" data-set="en">EN</button>
+      </div>
+      <button type="button" id="theme-toggle" class="theme" aria-label="Alternar tema claro/escuro / Toggle light/dark theme">
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 3v2.2M12 18.8V21M4.5 4.5l1.55 1.55M17.95 17.95 19.5 19.5M3 12h2.2M18.8 12H21M4.5 19.5l1.55-1.55M17.95 6.05 19.5 4.5"></path></svg>
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.6 6.6 0 0 0 10.5 10.5Z"></path></svg>
       </button>
-      <div class="langtoggle" role="group" aria-label="Idioma / Language">
-        <button type="button" data-set="pt" aria-pressed="false">PT</button>
-        <button type="button" data-set="en" aria-pressed="true">EN</button>
-      </div>
     </div>
   </div>
+</header>
 
-  <div class="wrap">
-  <div class="sheet">
-
-    <figure class="hero-banner">
-      <img src="assets/eesc-portal.jpg" alt="Portal vermelho na Escola de Engenharia de São Carlos (EESC), USP" loading="eager">
-      <figcaption>
-        <span data-lang-el="pt">Portal da EESC, USP São Carlos</span>
-        <span data-lang-el="en">EESC gateway, USP São Carlos campus</span>
-      </figcaption>
-    </figure>
-
-    <p class="eyebrow">São Carlos, São Paulo, Brasil</p>
+<div class="layout">
+  <aside class="profile" aria-label="Perfil / Profile">
+    <img class="photo" src="assets/retrato.jpg" alt="Felipi Adenildo Soares Sousa" width="144" height="192">
     <h1>Felipi Adenildo Soares Sousa</h1>
-    <blockquote class="tagline">
-      <!-- Quote kept in the original Portuguese regardless of site language, by Felipi's choice. -->
-      <p>"O correr da vida embrulha tudo. A vida é assim: esquenta e esfria, aperta e daí afrouxa, sossega e depois desinquieta. O que ela quer da gente é coragem."</p>
-      <cite>Guimarães Rosa, <em>Grande Sertão: Veredas</em> (1956)</cite>
-    </blockquote>
+    <p class="role"><span data-lang-el="pt"><strong>Engenheiro de Computação</strong>, USP São Carlos, 2026</span><span data-lang-el="en"><strong>Computer Engineer</strong>, University of São Paulo, 2026</span></p>
+    <p class="role"><span data-lang-el="pt">MBA em Engenharia de Software, USP/Esalq, em andamento</span><span data-lang-el="en">MBA in Software Engineering, USP/Esalq, in progress</span></p>
+    <p class="role">São Carlos, SP</p>
+    <ul class="plinks">
+      <li><a href="mailto:felipiadenildo@gmail.com">felipiadenildo@gmail.com</a></li>
+      <li><a href="cv/felipi-sousa-cv-bilingual.pdf"><span data-lang-el="pt">Currículo em PDF</span><span data-lang-el="en">Résumé (PDF)</span></a></li>
+      <li><a href="https://www.linkedin.com/in/felipiadenildo/" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="https://github.com/felipiadenildo" target="_blank" rel="noopener">GitHub</a> &middot; <a href="https://felipiadenildo.github.io/blog/">Blog</a></li>
+    </ul>
+  </aside>
 
-    <hr class="rule">
+  <main class="content" id="conteudo">
 
-    <p class="section-nav">
-      <a href="#sobre-h"><span data-lang-el="pt">Sobre</span><span data-lang-el="en">About</span></a><span class="sep">&middot;</span><a href="#experiencia-h"><span data-lang-el="pt">Experiência</span><span data-lang-el="en">Experience</span></a><span class="sep">&middot;</span><a href="#formacao-h"><span data-lang-el="pt">Formação</span><span data-lang-el="en">Education</span></a><span class="sep">&middot;</span><a href="#competencias-h"><span data-lang-el="pt">Competências</span><span data-lang-el="en">Skills</span></a><span class="sep">&middot;</span><a href="#destaques-h"><span data-lang-el="pt">Destaques</span><span data-lang-el="en">Highlights</span></a><span class="sep">&middot;</span><a href="#cv-h"><span data-lang-el="pt">Currículo</span><span data-lang-el="en">Résumé</span></a>
-    </p>
-
-    <section aria-labelledby="sobre-h">
+    <section id="sobre" class="about" aria-labelledby="sobre-h">
       <h2 id="sobre-h"><span data-lang-el="pt">Sobre</span><span data-lang-el="en">About</span></h2>
-      <div class="prose">
-        <img class="portrait" src="assets/retrato.jpg" alt="Foto de Felipi Adenildo Soares Sousa" loading="lazy">
-        <div data-lang-el="pt">
-          <p>Cursei Engenharia de Computação na Universidade de São Paulo. Nos últimos anos, uni desenvolvimento de software, automação e visão computacional para resolver problemas reais: anos automatizando processos num banco, e um trabalho de conclusão de curso aplicando visão computacional ao manejo ético de uma colônia de gatos no campus onde estudei. O que mais gosto no meu trabalho é entender um processo de ponta a ponta antes de escrever a primeira linha de código.</p>
-        </div>
-        <div data-lang-el="en">
-          <p>I studied Computer Engineering at the University of São Paulo. In recent years, I've combined software development, automation, and computer vision to solve real problems: <strong>three years</strong> automating processes at a bank, and an undergraduate thesis applying computer vision to the ethical management of a cat colony on the campus where I studied. What I care about most in my work is understanding a process end to end before writing the first line of code.</p>
-        </div>
-
-        <details class="accordion">
-          <summary class="accordion-toggle readmore-toggle" aria-label="Continuar lendo / Continue reading">
-            <svg class="plus-icon" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
-          </summary>
-          <div class="accordion-body">
-            <div data-lang-el="pt">
-              <p>Durante a graduação, trabalhei três anos em um banco, na área de automação. Atuei em projetos para diversas áreas da instituição, principalmente para o <em>middle-office</em>. Como estagiário de verão, fiquei alocado no time de Seguros, corrigindo e migrando planilhas de Excel e VBA conectadas a bancos de dados que ainda acumulavam erros e furos de auditoria. Propus melhorias e apliquei correções para que a solução pudesse ser atualizada de acordo com as necessidades e as tecnologias mais adequadas.</p>
-              <p>Em seguida, participei de um projeto importante de rastreamento de assinaturas de contrato, no qual o time de Formalização acompanhava cada contrato de forma manual e individual. O fluxo foi substituído por uma solução de automação com frameworks de <em>front-end</em>, integrações de API e serviços de AWS, trazendo eficiência, ganho de tempo e redução de erros para centenas de documentos diariamente. Nesse mesmo período, também usei o <strong>Power BI</strong> para organizar os dados que as áreas produziam, dando números para priorizar demandas e enxergar gargalos.</p>
-              <p>Conforme fui adquirindo experiência e passava a integrar soluções maiores da instituição, assumi a responsabilidade de acompanhar e gerir projetos, incluindo a seleção e o acompanhamento técnico de novos estagiários. Participei de projetos relevantes de integração entre soluções da área e de projetos menores, alguns sob minha responsabilidade direta: um de suporte à organização de documentos fiscais e contábeis da instituição, e outro de suporte técnico durante a aquisição de <strong>uma unidade na Europa</strong>, onde precisei discutir e traduzir decisões técnicas.</p>
-              <p>Depois, passei um semestre numa consultoria de tecnologia, desenvolvendo backend e modelagem de banco de dados para produtos de automação com inteligência artificial voltados à gestão de <em>call center</em>.</p>
-              <p>Na universidade, atuei na secretaria acadêmica do curso e ajudei a organizar a Semana da Engenharia de Computação em duas edições, articulando, em palestras e processos seletivos, a participação do banco em que trabalhei e abrindo oportunidades para outros alunos do campus.</p>
-              <p>Em paralelo, na universidade, ajudei a fundar um grupo de extensão da USP dedicado à colônia de gatos comunitários do campus, cuidando de captura, esterilização e devolução em parceria com ONGs e protetores da cidade. Esse trabalho virou <strong>meu tema de conclusão de curso</strong>: um <em>pipeline</em> de visão computacional pensado para tornar esse manejo mais ético e mais eficiente.</p>
-              <p>Além disso, fui representante discente na universidade por <strong>catorze mandatos</strong>, em seis colegiados e comissões da EESC e do ICMC, órgãos com direito a voto que decidem regras de curso, orçamento e infraestrutura ao lado de professores e da direção.</p>
-              <p>Antes da faculdade, ajudei alunos do ensino médio com matemática, física e química em cursinhos da minha cidade. Também gosto de ciência, computação e jogos.</p>
-            </div>
-            <div data-lang-el="en">
-              <p>During my degree, I spent three years working at a bank, in the automation area. I worked on projects for several parts of the institution, mostly for the <em>middle office</em>. As a summer intern, I was placed on the Insurance team, fixing and migrating Excel and VBA spreadsheets connected to databases that still carried errors and audit gaps. I proposed improvements and applied fixes so the solution could be brought up to date with proper needs and technology.</p>
-              <p>I then joined an important project tracking contract signatures, where the Formalization team followed up on every contract manually, one by one. That workflow was replaced with an automated solution built with <em>front-end</em> frameworks, API integrations, and AWS services, bringing efficiency, time savings, and fewer errors to hundreds of documents a day. During that same period, I also used <strong>Power BI</strong> to organize the data these areas were producing, giving them numbers to prioritize work and spot bottlenecks.</p>
-              <p>As I gained experience and started integrating larger solutions across the institution, I took on responsibility for tracking and managing projects, including interviewing and technically mentoring new interns. I worked on major projects integrating different solutions across the area, and on smaller ones I was directly responsible for: one supporting the organization of the institution's tax and accounting records, and another providing technical support during the acquisition of <strong>a unit in Europe</strong>, where I had to discuss and translate technical decisions.</p>
-              <p>Afterward, I spent a semester at a technology consultancy, building backend and database models for AI-driven automation products aimed at <em>call center</em> management.</p>
-              <p>At university, I worked in the program's academic office and helped organize Computer Engineering Week twice, coordinating the participation of the bank I worked for in talks and recruitment processes, in the process opening opportunities for other students on campus.</p>
-              <p>Alongside that, I helped found a university extension group dedicated to the campus's community cat colony, handling trapping, neutering, and release in partnership with local NGOs and caregivers. That work became <strong>the subject of my undergraduate thesis</strong>: a computer vision <em>pipeline</em> meant to make that management more ethical and more efficient.</p>
-              <p>I also served <strong>fourteen terms</strong> as an elected student representative, on six university committees and boards, bodies with voting power over course rules, budget, and infrastructure alongside faculty and the administration.</p>
-              <p>Before university, I helped high school students with math, physics, and chemistry at prep schools in my hometown. I also enjoy science, computing, and games.</p>
-            </div>
-          </div>
-        </details>
+      <div data-lang-el="pt">
+        <p>Sou engenheiro de computação e trabalho com software, dados e automação de processos. Passei três anos no BTG Pactual automatizando a operação de middle office. Construí, entre outros, um rastreador de assinaturas em tempo real e painéis em Power BI usados por várias áreas.</p>
+        <p>Depois, construí pipelines de dados em GCP para um produto de IA na HVAR Consulting. No TCC, usei visão computacional para acompanhar a colônia de gatos do campus da USP São Carlos. Hoje faço MBA em Engenharia de Software na USP/Esalq.</p>
+      </div>
+      <div data-lang-el="en">
+        <p>I'm a computer engineer working on software, data and process automation. I spent three years at BTG Pactual automating middle-office operations. Among other things, I built a real-time signature tracker and Power BI dashboards used across several departments.</p>
+        <p>I then built data pipelines on GCP for an AI product at HVAR Consulting. My undergraduate thesis used computer vision to monitor the cat colony on the USP São Carlos campus. I'm now doing an MBA in Software Engineering at USP/Esalq.</p>
       </div>
     </section>
 
-    <section aria-labelledby="experiencia-h">
-      <h2 id="experiencia-h"><span data-lang-el="pt">Experiência</span><span data-lang-el="en">Experience</span></h2>
-      <div class="exp-list">
-
-        <article class="exp-item">
-          <details class="accordion">
-            <summary class="accordion-toggle">
-              <div class="accordion-head">
-                <p class="exp-meta"><span>HVAR</span><span>Jan 2024 &ndash; Jun 2024</span></p>
-                <p class="exp-role">
-                  <span><span data-lang-el="pt">Estagiário (Desenvolvedor de Software)</span><span data-lang-el="en">Software Developer Intern</span></span>
-                  <span class="place"><span data-lang-el="pt">Remoto, SP</span><span data-lang-el="en">Remote, SP</span></span>
-                </p>
-              </div>
-              <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="accordion-body">
-              <div data-lang-el="pt"><ul class="exp-bullets">
-                <li>Desenvolveu módulos de backend e modelagem de banco de dados em Python para um produto de Inteligência Artificial voltado à gestão de call centers.</li>
-                <li>Automatizou fluxos de dados internos, reduzindo tarefas manuais e apoiando diretamente as operações da equipe.</li>
-              </ul></div>
-              <div data-lang-el="en"><ul class="exp-bullets">
-                <li>Built backend modules and database models in Python for an AI product used in call center management.</li>
-                <li>Automated internal data flows, cutting down manual work and directly supporting the operations team.</li>
-              </ul></div>
-              <div class="tech-stack">
-                <span class="tech-tag">Python</span><span class="tech-tag">Backend</span><span class="tech-tag">Database Modeling</span><span class="tech-tag">AI Integration</span>
-              </div>
-            </div>
-          </details>
-        </article>
-
-        <article class="exp-item">
-          <p class="exp-meta"><span>BTG Pactual</span><span>Jul 2020 &ndash; Nov 2023</span></p>
-          <div class="corp-timeline">
-
-            <div class="corp-entry">
-              <details class="accordion">
-                <summary class="accordion-toggle">
-                  <div class="accordion-head">
-                    <p class="exp-role">
-                      <span><span data-lang-el="pt">Assistente Bancário</span><span data-lang-el="en">Banking Assistant (Software Automation)</span></span>
-                      <span class="place">Nov 2022&ndash;Nov 2023 &middot; <span data-lang-el="pt">São Paulo, SP (Híbrido)</span><span data-lang-el="en">São Paulo, SP (Hybrid)</span></span>
-                    </p>
-                  </div>
-                  <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                </summary>
-                <div class="accordion-body">
-                  <div data-lang-el="pt"><ul class="exp-bullets">
-                    <li>Desenvolveu e manteve pipelines de automação em Python, JavaScript e AWS (EC2, S3, RDS, Lambda), incluindo a integração das APIs da Clicksign e DocuSign para automatizar a geração, formalização e o registro de documentos de clientes, aumentando a escalabilidade e a resiliência operacional dos sistemas internos.</li>
-                    <li>Foi o ponto de contato técnico, em inglês, de um cliente interno em Luxemburgo durante um processo de aquisição bancária, coordenando fluxos documentais em nuvem com diferença de fuso horário e traduzindo decisões técnicas para interlocutores sem formação técnica e de outra cultura institucional.</li>
-                    <li>Deu suporte a projetos menores sob responsabilidade direta, incluindo a organização de documentos fiscais e contábeis da instituição.</li>
-                    <li>Atuou em projetos com stacks diferentes, incluindo front-end em TypeScript, serviços em Python e Node.js, implantação em containers na nuvem, bancos relacionais e NoSQL e testes automatizados, em times organizados com Jira e Confluence.</li>
-                    <li>Documentou tecnicamente os projetos de automação e participou da contratação, integração e gestão de novos estagiários.</li>
-                  </ul></div>
-                  <div data-lang-el="en"><ul class="exp-bullets">
-                    <li>Built and maintained automation pipelines in Python, JavaScript, and AWS (EC2, S3, RDS, Lambda), including integrating the Clicksign and DocuSign APIs to automate document generation, formalization, and record-keeping for clients, increasing the scalability and operational resilience of internal systems.</li>
-                    <li>Served as the technical point of contact, in English, for an internal client in Luxembourg during a banking acquisition, coordinating cloud-based document workflows across time zones and explaining technical decisions to non-technical stakeholders from a different institutional culture.</li>
-                    <li>Supported smaller projects under direct responsibility, including the organization of the institution's tax and accounting records.</li>
-                    <li>Worked across projects with different stacks, including TypeScript front ends, Python and Node.js services, containerized deployments in the cloud, relational and NoSQL databases, and automated tests, in teams organized with Jira and Confluence.</li>
-                    <li>Documented automation projects and took part in hiring, onboarding, and managing new interns.</li>
-                  </ul></div>
-                  <div class="tech-stack">
-                    <span class="tech-tag">Python</span><span class="tech-tag">JavaScript</span><span class="tech-tag">TypeScript</span><span class="tech-tag">AWS (EC2, S3, RDS, Lambda)</span><span class="tech-tag">SQL / NoSQL</span><span class="tech-tag">Clicksign</span><span class="tech-tag">DocuSign</span>
-                  </div>
-                </div>
-              </details>
-            </div>
-
-            <div class="corp-entry">
-              <details class="accordion">
-                <summary class="accordion-toggle">
-                  <div class="accordion-head">
-                    <p class="exp-role">
-                      <span><span data-lang-el="pt">Estagiário</span><span data-lang-el="en">Intern</span></span>
-                      <span class="place">Jan 2021&ndash;Nov 2022 &middot; <span data-lang-el="pt">São Paulo, SP (Remoto)</span><span data-lang-el="en">São Paulo, SP (Remote)</span></span>
-                    </p>
-                  </div>
-                  <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                </summary>
-                <div class="accordion-body">
-                  <div data-lang-el="pt"><ul class="exp-bullets">
-                    <li>Liderou a construção ponta a ponta de um sistema de rastreamento de assinaturas de documentos em tempo real, em Python e integrado à API da Clicksign, com um dashboard web reativo que permitiu aos analistas acompanhar o status dos documentos diretamente, eliminando o acompanhamento manual anterior de milhares de documentos por mês e horas diárias de controle manual.</li>
-                    <li>Organizou, em Power BI, os dados produzidos pelos times de middle-office e formalização, dando a essas áreas indicadores para priorizar demandas e identificar gargalos operacionais; os painéis eram usados por várias áreas e seus gestores.</li>
-                    <li>Coordenou projetos de automação que conectavam diferentes áreas do banco, com responsabilidade direta sobre entregas e acompanhamento técnico de novos estagiários, incluindo o projeto de modernização que migrou sistemas legados para uma stack mais atual (AWS, React, Python, SQL e NoSQL) e uniu mais de cinco fluxos antes isolados num sistema único.</li>
-                  </ul></div>
-                  <div data-lang-el="en"><ul class="exp-bullets">
-                    <li>Led the end-to-end build of a real-time document-signature tracking system in Python, integrated with the Clicksign API, including a reactive web dashboard that let analysts track document status directly, replacing what had been a manual process for thousands of documents a month and removing hours of manual tracking every day.</li>
-                    <li>Organized, in Power BI, the data produced by the middle-office and formalization teams, giving those areas indicators to prioritize demands and identify operational bottlenecks; the dashboards were used by several areas and their managers.</li>
-                    <li>Coordinated automation projects that connected different areas of the bank, with direct responsibility for delivery and for mentoring new interns, including a modernization effort that migrated legacy systems to a more current stack (AWS, React, Python, SQL, and NoSQL) and brought more than five standalone workflows into a single system.</li>
-                  </ul></div>
-                  <div class="tech-stack">
-                    <span class="tech-tag">Python</span><span class="tech-tag">Clicksign API</span><span class="tech-tag">Power BI</span><span class="tech-tag">AWS</span><span class="tech-tag">React</span><span class="tech-tag">SQL / NoSQL</span>
-                  </div>
-                </div>
-              </details>
-            </div>
-
-            <div class="corp-entry">
-              <details class="accordion">
-                <summary class="accordion-toggle">
-                  <div class="accordion-head">
-                    <p class="exp-role">
-                      <span>Summer Intern</span>
-                      <span class="place">Jul&ndash;Aug 2020 &middot; <span data-lang-el="pt">São Paulo, SP (Remoto)</span><span data-lang-el="en">São Paulo, SP (Remote)</span></span>
-                    </p>
-                  </div>
-                  <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                </summary>
-                <div class="accordion-body">
-                  <div data-lang-el="pt"><ul class="exp-bullets">
-                    <li>Desenvolveu scripts em VBA, SQL Server e Python para automatizar tarefas administrativas do setor de Seguros durante o período de estágio de verão.</li>
-                    <li>Corrigiu e migrou planilhas de Excel/VBA conectadas a SQL que acumulavam erros e furos de auditoria.</li>
-                  </ul></div>
-                  <div data-lang-el="en"><ul class="exp-bullets">
-                    <li>Wrote scripts in VBA, SQL Server, and Python to automate administrative tasks for the Insurance division during the summer internship.</li>
-                    <li>Fixed and migrated SQL-connected Excel/VBA spreadsheets that carried recurring errors and audit gaps.</li>
-                  </ul></div>
-                  <div class="tech-stack">
-                    <span class="tech-tag">VBA</span><span class="tech-tag">SQL Server</span><span class="tech-tag">Python</span>
-                  </div>
-                </div>
-              </details>
-            </div>
-
-          </div>
-        </article>
-
-        <article class="exp-item">
-          <details class="accordion">
-            <summary class="accordion-toggle">
-              <div class="accordion-head">
-                <p class="exp-meta"><span data-lang-el="pt">Objetivo Teresina / Aulas Particulares</span><span data-lang-el="en">Objetivo Teresina / Private Tutoring</span><span>Mar 2017 &ndash; Dec 2018</span></p>
-                <p class="exp-role">
-                  <span><span data-lang-el="pt">Monitor / Tutor de Ciências Exatas</span><span data-lang-el="en">Science Tutor</span></span>
-                  <span class="place"><span data-lang-el="pt">Teresina, PI</span><span data-lang-el="en">Teresina, PI</span></span>
-                </p>
-              </div>
-              <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="accordion-body">
-              <div data-lang-el="pt"><ul class="exp-bullets">
-                <li>Foi monitor de Matemática, Física e Química no cursinho Objetivo Teresina, depois tutor particular autônomo, ajudando alunos do ensino médio a desenvolver raciocínio lógico e a resolver problemas.</li>
-              </ul></div>
-              <div data-lang-el="en"><ul class="exp-bullets">
-                <li>Tutored Math, Physics, and Chemistry at Objetivo Teresina prep school, then worked as a self-employed private tutor, helping high school students develop logical reasoning and problem-solving skills.</li>
-              </ul></div>
-            </div>
-          </details>
-        </article>
-
-      </div>
-    </section>
-
-    <section aria-labelledby="formacao-h">
-      <h2 id="formacao-h"><span data-lang-el="pt">Formação</span><span data-lang-el="en">Education</span></h2>
-      <div class="exp-list">
-
-        <article class="exp-item">
-          <details class="accordion">
-            <summary class="accordion-toggle">
-              <div class="accordion-head">
-                <p class="exp-meta"><span>Universidade de São Paulo (USP/Esalq)</span><span><span data-lang-el="pt">Out 2026 &ndash; previsão 2028</span><span data-lang-el="en">Oct 2026 &ndash; expected 2028</span></span></p>
-                <p class="exp-role">
-                  <span><span data-lang-el="pt">MBA em Engenharia de Software</span><span data-lang-el="en">MBA in Software Engineering</span></span>
-                  <span class="place"><span data-lang-el="pt">EaD</span><span data-lang-el="en">Online</span></span>
-                </p>
-              </div>
-              <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="accordion-body">
-              <p class="exp-dept">
-                <span data-lang-el="pt">Pós-graduação lato sensu, em andamento.</span>
-                <span data-lang-el="en">Graduate program, in progress.</span>
-              </p>
-            </div>
-          </details>
-        </article>
-
-        <article class="exp-item">
-          <details class="accordion">
-            <summary class="accordion-toggle">
-              <div class="accordion-head">
-                <p class="exp-meta"><span>Universidade de São Paulo (USP)</span><span>Feb 2019 &ndash; Jul 2026</span></p>
-                <p class="exp-role">
-                  <span><span data-lang-el="pt">Bacharelado em Engenharia de Computação</span><span data-lang-el="en">B.S. in Computer Engineering</span></span>
-                  <span class="place"><span data-lang-el="pt">São Carlos, SP</span><span data-lang-el="en">São Carlos, SP</span></span>
-                </p>
-              </div>
-              <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="accordion-body">
-              <p class="exp-dept">
-                <span data-lang-el="pt">Escola de Engenharia de São Carlos (EESC) &amp; Instituto de Ciências Matemáticas e de Computação (ICMC)</span>
-                <span data-lang-el="en">São Carlos School of Engineering (EESC) &amp; Institute of Mathematical and Computer Sciences (ICMC)</span>
-              </p>
-              <div data-lang-el="pt"><ul class="exp-bullets">
-                <li><strong>Monografia:</strong> Estudo e Concepção de um Sistema de Monitoramento e Apoio ao Manejo por Visão Computacional para a Colônia de Gatos da USP São Carlos. <strong>Orientador:</strong> Prof. Dr. Matheus Machado dos Santos. <strong>Código:</strong> <a href="https://github.com/felipiadenildo/felinet" target="_blank" rel="noopener"><em>felinet</em> no GitHub</a>.</li>
-                <li>Projetou um pipeline de visão computacional em 4 fases (ingestão, detecção de fauna, classificação de espécie e reidentificação individual). Integrou os modelos MegaDetector, SpeciesNet, MegaDescriptor e PetFace, com mascaramento de pessoas em conformidade com a LGPD.</li>
-              </ul></div>
-              <div data-lang-el="en"><ul class="exp-bullets">
-                <li><strong>Thesis:</strong> Study and Design of a Computer-Vision-Based Monitoring and Management-Support System for the USP São Carlos Cat Colony. <strong>Advisor:</strong> Prof. Dr. Matheus Machado dos Santos. <strong>Code:</strong> <a href="https://github.com/felipiadenildo/felinet" target="_blank" rel="noopener"><em>felinet</em> on GitHub</a>.</li>
-                <li>Designed a 4-stage computer vision pipeline (ingestion, wildlife detection, species classification, and individual re-identification). Integrated the MegaDetector, SpeciesNet, MegaDescriptor, and PetFace models, with person-masking for LGPD (Brazil's data protection law) compliance.</li>
-              </ul></div>
-            </div>
-          </details>
-        </article>
-
-        <article class="exp-item">
-          <details class="accordion">
-            <summary class="accordion-toggle">
-              <div class="accordion-head">
-                <p class="exp-meta"><span data-lang-el="pt">Escola de Formação de Oficiais da Marinha Mercante (EFOMM)</span><span data-lang-el="en">Merchant Marine Officer Training School (EFOMM)</span><span>Jan 2018 &ndash; Jun 2018</span></p>
-                <p class="exp-role">
-                  <span><span data-lang-el="pt">Ciências Náuticas</span><span data-lang-el="en">Nautical Sciences</span></span>
-                  <span class="place"><span data-lang-el="pt">Belém, PA</span><span data-lang-el="en">Belém, PA</span></span>
-                </p>
-              </div>
-              <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="accordion-body">
-              <p class="exp-dept"><span data-lang-el="pt">Período cursado.</span><span data-lang-el="en">Coursework attended.</span></p>
-            </div>
-          </details>
-        </article>
-
-        <article class="exp-item">
-          <details class="accordion">
-            <summary class="accordion-toggle">
-              <div class="accordion-head">
-                <p class="exp-meta"><span data-lang-el="pt">Universidade Federal do Piauí (UFPI)</span><span data-lang-el="en">Federal University of Piauí (UFPI)</span><span>Jul 2015 &ndash; Dec 2015</span></p>
-                <p class="exp-role">
-                  <span><span data-lang-el="pt">Engenharia Mecânica</span><span data-lang-el="en">Mechanical Engineering</span></span>
-                  <span class="place"><span data-lang-el="pt">Teresina, PI</span><span data-lang-el="en">Teresina, PI</span></span>
-                </p>
-              </div>
-              <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="accordion-body">
-              <p class="exp-dept"><span data-lang-el="pt">Período cursado.</span><span data-lang-el="en">Coursework attended.</span></p>
-            </div>
-          </details>
-        </article>
-
-      </div>
-    </section>
-
-    <section aria-labelledby="competencias-h">
+    <section id="competencias" aria-labelledby="competencias-h">
       <h2 id="competencias-h"><span data-lang-el="pt">Competências</span><span data-lang-el="en">Skills</span></h2>
-      <dl class="skills-list">
-        <dt><span data-lang-el="pt">Programação</span><span data-lang-el="en">Programming</span></dt>
-        <dd><span class="skill-core">Python</span><span class="sep">&middot;</span><span class="skill-core">TypeScript</span><span class="sep">&middot;</span><span class="skill-core">JavaScript</span><span class="sep">&middot;</span><span class="skill-core">SQL</span><span class="sep">&middot;</span>Java<span class="sep">&middot;</span>C/C++<span class="sep">&middot;</span>Bash<span class="sep">&middot;</span>VBA</dd>
-
-        <dt><span data-lang-el="pt">Backend &amp; Frontend</span><span data-lang-el="en">Backend &amp; Frontend</span></dt>
-        <dd><span class="skill-core">REST APIs</span><span class="sep">&middot;</span>Flask<span class="sep">&middot;</span><span class="skill-core">Node.js</span><span class="sep">&middot;</span>NestJS<span class="sep">&middot;</span>Spring Boot<span class="sep">&middot;</span><span class="skill-core">React</span><span class="sep">&middot;</span>Next.js<span class="sep">&middot;</span>Angular<span class="sep">&middot;</span>HTML/CSS</dd>
-
-        <dt><span data-lang-el="pt">Dados &amp; BI</span><span data-lang-el="en">Data &amp; BI</span></dt>
-        <dd><span data-lang-el="pt">Power BI<span class="sep">&middot;</span>pipelines ETL<span class="sep">&middot;</span>pandas<span class="sep">&middot;</span>SQL Server<span class="sep">&middot;</span>PostgreSQL<span class="sep">&middot;</span>MongoDB<span class="sep">&middot;</span>DynamoDB</span><span data-lang-el="en">Power BI<span class="sep">&middot;</span>ETL pipelines<span class="sep">&middot;</span>pandas<span class="sep">&middot;</span>SQL Server<span class="sep">&middot;</span>PostgreSQL<span class="sep">&middot;</span>MongoDB<span class="sep">&middot;</span>DynamoDB</span></dd>
-
-        <dt><span data-lang-el="pt">Cloud &amp; DevOps</span><span data-lang-el="en">Cloud &amp; DevOps</span></dt>
-        <dd><span class="skill-core">AWS (EC2, S3, RDS, Lambda)</span><span class="sep">&middot;</span>Azure<span class="sep">&middot;</span><span class="skill-core">Docker</span><span class="sep">&middot;</span>Kubernetes<span class="sep">&middot;</span><span class="skill-core">Git</span><span class="sep">&middot;</span><span class="skill-core">Linux</span></dd>
-
-        <dt><span data-lang-el="pt">Testes &amp; Ferramentas</span><span data-lang-el="en">Testing &amp; Tools</span></dt>
-        <dd><span data-lang-el="pt">Pytest<span class="sep">&middot;</span>Jest<span class="sep">&middot;</span>Jira<span class="sep">&middot;</span>Confluence</span><span data-lang-el="en">Pytest<span class="sep">&middot;</span>Jest<span class="sep">&middot;</span>Jira<span class="sep">&middot;</span>Confluence</span></dd>
-
-        <dt><span data-lang-el="pt">IA</span><span data-lang-el="en">AI</span></dt>
-        <dd><span data-lang-el="pt">PyTorch<span class="sep">&middot;</span>OpenCV<span class="sep">&middot;</span>visão computacional (detecção, reidentificação)<span class="sep">&middot;</span>APIs de LLM e engenharia de prompt<span class="sep">&middot;</span>assistentes de IA para programação (Claude Code, GitHub Copilot)</span><span data-lang-el="en">PyTorch<span class="sep">&middot;</span>OpenCV<span class="sep">&middot;</span>computer vision (detection, re-identification)<span class="sep">&middot;</span>LLM APIs and prompt engineering<span class="sep">&middot;</span>AI coding assistants (Claude Code, GitHub Copilot)</span></dd>
-
-        <dt><span data-lang-el="pt">Embarcados (graduação)</span><span data-lang-el="en">Embedded (coursework)</span></dt>
-        <dd><span data-lang-el="pt">C<span class="sep">&middot;</span>Linux embarcado<span class="sep">&middot;</span>microcontroladores</span><span data-lang-el="en">C<span class="sep">&middot;</span>Embedded Linux<span class="sep">&middot;</span>microcontrollers</span></dd>
-
-        <dt><span data-lang-el="pt">Idiomas</span><span data-lang-el="en">Languages</span></dt>
-        <dd>
-          <span data-lang-el="pt">Português (nativo)<span class="sep">&middot;</span>Inglês (fluente)<span class="sep">&middot;</span>Espanhol (intermediário/avançado)</span><span data-lang-el="en">Portuguese (native)<span class="sep">&middot;</span>English (fluent)<span class="sep">&middot;</span>Spanish (intermediate/advanced)</span>
-        </dd>
+      <dl class="skills" data-lang-el="pt">
+        <dt>Programação</dt><dd>Python, SQL, TypeScript, JavaScript, Java, C/C++, Bash, VBA</dd>
+        <dt>Dados e BI</dt><dd>SQL (CTEs, window functions, stored procedures, índices), pipelines ETL/ELT, pandas, Power BI (DAX, Power Query), Excel avançado, BigQuery, SQL Server, PostgreSQL, MongoDB, DynamoDB; modelagem de dados</dd>
+        <dt>Cloud e DevOps</dt><dd>AWS (EC2, S3, RDS, Lambda), GCP (BigQuery, Cloud Storage, Cloud Functions, Cloud Run), Azure, Docker, Kubernetes, Git, Linux</dd>
+        <dt>Backend e frontend</dt><dd>APIs REST, Flask, Node.js, NestJS, Spring Boot, React, Next.js, Angular, HTML/CSS</dd>
+        <dt>IA</dt><dd>PyTorch, OpenCV, visão computacional (detecção, reidentificação), APIs de LLM e engenharia de prompt, Claude Code, GitHub Copilot</dd>
+        <dt>Testes e gestão</dt><dd>Pytest, Jest, Jira, Confluence</dd>
+        <dt>Embarcados</dt><dd>C, Linux embarcado, microcontroladores (na graduação)</dd>
+        <dt>Idiomas</dt><dd>Português (nativo), inglês (fluente), espanhol (B1), mandarim (básico; curso de 30 h da Macau University of Science and Technology, 2022), japonês (básico)</dd>
+      </dl>
+      <dl class="skills" data-lang-el="en">
+        <dt>Programming</dt><dd>Python, SQL, TypeScript, JavaScript, Java, C/C++, Bash, VBA</dd>
+        <dt>Data and BI</dt><dd>SQL (CTEs, window functions, stored procedures, indexes), ETL/ELT pipelines, pandas, Power BI (DAX, Power Query), advanced Excel, BigQuery, SQL Server, PostgreSQL, MongoDB, DynamoDB; data modeling</dd>
+        <dt>Cloud and DevOps</dt><dd>AWS (EC2, S3, RDS, Lambda), GCP (BigQuery, Cloud Storage, Cloud Functions, Cloud Run), Azure, Docker, Kubernetes, Git, Linux</dd>
+        <dt>Backend and frontend</dt><dd>REST APIs, Flask, Node.js, NestJS, Spring Boot, React, Next.js, Angular, HTML/CSS</dd>
+        <dt>AI</dt><dd>PyTorch, OpenCV, computer vision (detection, re-identification), LLM APIs and prompt engineering, Claude Code, GitHub Copilot</dd>
+        <dt>Testing and tools</dt><dd>Pytest, Jest, Jira, Confluence</dd>
+        <dt>Embedded</dt><dd>C, embedded Linux, microcontrollers (in coursework)</dd>
+        <dt>Languages</dt><dd>Portuguese (native), English (fluent), Spanish (B1), Mandarin (basic; 30-hour course, Macau University of Science and Technology, 2022), Japanese (basic)</dd>
       </dl>
     </section>
 
-    <section aria-labelledby="projetos-h">
-      <h2 id="projetos-h"><span data-lang-el="pt">Projetos Acadêmicos</span><span data-lang-el="en">Academic Projects</span></h2>
-      <div class="exp-list">
+    <section id="experiencia" aria-labelledby="experiencia-h">
+      <h2 id="experiencia-h"><span data-lang-el="pt">Experiência</span><span data-lang-el="en">Experience</span></h2>
+      <div class="entries">
 
-        <article class="exp-item">
-          <details class="accordion">
-            <summary class="accordion-toggle">
-              <div class="accordion-head">
-                <p class="exp-meta"><span>Gatos do C2</span><span>Jul 2022 &ndash; <span data-lang-el="pt">presente</span><span data-lang-el="en">present</span></span></p>
-                <p class="exp-role">
-                  <span><span data-lang-el="pt">Membro Fundador e Voluntário</span><span data-lang-el="en">Founding Member &amp; Volunteer</span></span>
-                  <span class="place"><span data-lang-el="pt">São Carlos, SP</span><span data-lang-el="en">São Carlos, SP</span></span>
-                </p>
-              </div>
-              <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="accordion-body">
-              <div data-lang-el="pt"><ul class="exp-bullets">
-                <li>Um dos alunos que, em meados de 2022, oficializou o grupo como ação de extensão dedicada ao cuidado e controle populacional da fauna sinantrópica na USP. Iniciou as ações e a presença online do grupo (<a href="https://www.instagram.com/gatosdoc2/" target="_blank" rel="noopener">@gatosdoc2</a>).</li>
-                <li>Gerencia operações logísticas, rastreamento de dados populacionais e encaminhamento veterinário para o método CED, em parceria com a ONG <a href="https://www.instagram.com/amigos_salvando_amigos/" target="_blank" rel="noopener">Amigos Salvando Amigos</a> e protetores da cidade.</li>
-                <li>Palestras de educação ambiental no <a href="https://saocarlos.usp.br/palestra-conscientiza-alunos-do-projeto-pequeno-cidadao-sobre-respeito-e-bem-estar-animal/" target="_blank" rel="noopener">Projeto Pequeno Cidadão</a>.</li>
-              </ul></div>
-              <div data-lang-el="en"><ul class="exp-bullets">
-                <li>One of the students who, in mid-2022, formalized the group as a university extension initiative dedicated to the care and population control of synanthropic fauna at USP. Launched its activities and online presence (<a href="https://www.instagram.com/gatosdoc2/" target="_blank" rel="noopener">@gatosdoc2</a>).</li>
-                <li>Manages logistics, population-tracking data, and veterinary referrals for the TNR method, in partnership with the NGO <a href="https://www.instagram.com/amigos_salvando_amigos/" target="_blank" rel="noopener">Amigos Salvando Amigos</a> and independent local caregivers.</li>
-                <li>Delivered environmental-education talks through the <a href="https://saocarlos.usp.br/palestra-conscientiza-alunos-do-projeto-pequeno-cidadao-sobre-respeito-e-bem-estar-animal/" target="_blank" rel="noopener">Projeto Pequeno Cidadão</a> outreach program.</li>
-              </ul></div>
-            </div>
-          </details>
+        <article class="entry">
+          <div class="head">
+            <h3><span data-lang-el="pt">Estagiário de Dados (Big Data)</span><span data-lang-el="en">Data Intern (Big Data)</span></h3>
+            <span class="date"><span data-lang-el="pt">abr 2024 &ndash; set 2024</span><span data-lang-el="en">Apr 2024 &ndash; Sep 2024</span></span>
+          </div>
+          <p class="org">HVAR Consulting &middot; <span data-lang-el="pt">remoto</span><span data-lang-el="en">remote</span></p>
+          <ul data-lang-el="pt">
+            <li>Desenvolveu módulos de backend e a modelagem de banco de dados, em Python, para um produto de IA de gestão de call centers.</li>
+            <li>Construiu pipelines ETL/ELT no GCP (BigQuery, Cloud Storage, Cloud Functions e Cloud Run) com os dados de atendimento.</li>
+            <li>Automatizou fluxos de dados internos e reduziu tarefas manuais da equipe.</li>
+          </ul>
+          <ul data-lang-el="en">
+            <li>Built backend modules and the database model, in Python, for an AI product for call center management.</li>
+            <li>Built ETL/ELT pipelines on GCP (BigQuery, Cloud Storage, Cloud Functions and Cloud Run) for the call center's service data.</li>
+            <li>Automated internal data flows, cutting manual work for the team.</li>
+          </ul>
+          <p class="tools">Python, GCP, BigQuery, ETL/ELT</p>
         </article>
 
-        <article class="exp-item">
-          <details class="accordion">
-            <summary class="accordion-toggle">
-              <div class="accordion-head">
-                <p class="exp-meta"><span>PUB (<span data-lang-el="pt">Projeto Memória Virtual</span><span data-lang-el="en">Virtual Memory Project</span>)</span><span>Sep 2020 &ndash; Sep 2021</span></p>
-                <p class="exp-role">
-                  <span><span data-lang-el="pt">Aluno de Iniciação Científica</span><span data-lang-el="en">Undergraduate Research Assistant</span></span>
-                  <span class="place"><span data-lang-el="pt">São Carlos, SP</span><span data-lang-el="en">São Carlos, SP</span></span>
-                </p>
+        <article class="entry">
+          <div class="head">
+            <h3>BTG Pactual</h3>
+            <span class="date"><span data-lang-el="pt">jul 2020 &ndash; nov 2023</span><span data-lang-el="en">Jul 2020 &ndash; Nov 2023</span></span>
+          </div>
+          <p class="org"><span data-lang-el="pt">Automação do middle office &middot; São Paulo, SP &middot; três cargos</span><span data-lang-el="en">Middle-office automation &middot; São Paulo &middot; three roles</span></p>
+          <div class="roles">
+
+            <div>
+              <div class="head">
+                <h4><span data-lang-el="pt">Assistente Bancário</span><span data-lang-el="en">Banking Assistant (Software Automation)</span></h4>
+                <span class="date"><span data-lang-el="pt">nov 2022 &ndash; nov 2023 &middot; híbrido</span><span data-lang-el="en">Nov 2022 &ndash; Nov 2023 &middot; hybrid</span></span>
               </div>
-              <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="accordion-body">
-              <div data-lang-el="pt"><ul class="exp-bullets">
-                <li>Atuou na engenharia e no desenvolvimento de um <a href="https://mff.icmc.usp.br/historia" target="_blank" rel="noopener">sistema web gratuito</a>, com o objetivo de centralizar e disponibilizar dados sobre bens patrimoniais de acervos históricos brasileiros. Orientadora: Profa. Dra. Elisa Yumi Nakagawa.</li>
-              </ul></div>
-              <div data-lang-el="en"><ul class="exp-bullets">
-                <li>Worked on the engineering and development of a <a href="https://mff.icmc.usp.br/historia" target="_blank" rel="noopener">free web system</a> aimed at centralizing data on heritage assets from Brazilian historical collections. Advisor: Prof. Dr. Elisa Yumi Nakagawa.</li>
-              </ul></div>
+              <ul data-lang-el="pt">
+                <li>Desenvolveu e manteve pipelines de automação em Python, JavaScript e AWS (EC2, S3, RDS, Lambda).</li>
+                <li>Integrou as APIs da Clicksign e da DocuSign para gerar, formalizar e registrar documentos de clientes.</li>
+                <li>Foi o contato técnico, em inglês, de um cliente interno em Luxemburgo durante uma aquisição bancária, explicando decisões técnicas para quem não era da área.</li>
+                <li>Trabalhou com stacks diferentes: front-end em TypeScript, serviços em Python e Node.js, containers na nuvem, bancos relacionais e NoSQL.</li>
+                <li>Apoiou um projeto de organização de documentos fiscais e contábeis integrado ao SAP.</li>
+                <li>Documentou os projetos e participou da seleção e do acompanhamento de novos estagiários.</li>
+              </ul>
+              <ul data-lang-el="en">
+                <li>Built and maintained automation pipelines in Python, JavaScript and AWS (EC2, S3, RDS, Lambda).</li>
+                <li>Integrated the Clicksign and DocuSign APIs to generate, execute and record client documents.</li>
+                <li>Was the technical contact, in English, for an internal client in Luxembourg during a bank acquisition, explaining technical decisions to non-technical stakeholders.</li>
+                <li>Worked across stacks: TypeScript front ends, Python and Node.js services, cloud containers, relational and NoSQL databases.</li>
+                <li>Supported a project organizing tax and accounting records, integrated with SAP.</li>
+                <li>Documented the projects and helped select and supervise new interns.</li>
+              </ul>
+              <p class="tools">Python, JavaScript, TypeScript, AWS, Clicksign, DocuSign, SQL, NoSQL, Jira, Confluence</p>
             </div>
-          </details>
-        </article>
 
-        <article class="exp-item">
-          <details class="accordion">
-            <summary class="accordion-toggle">
-              <div class="accordion-head">
-                <p class="exp-meta"><span>Projeto Semente</span><span>Apr 2020 &ndash; Dec 2020</span></p>
-                <p class="exp-role">
-                  <span><span data-lang-el="pt">Membro da Equipe de Comunicação</span><span data-lang-el="en">Communications Team Member</span></span>
-                  <span class="place"><span data-lang-el="pt">São Carlos, SP</span><span data-lang-el="en">São Carlos, SP</span></span>
-                </p>
+            <div>
+              <div class="head">
+                <h4><span data-lang-el="pt">Estagiário</span><span data-lang-el="en">Intern</span></h4>
+                <span class="date"><span data-lang-el="pt">jan 2021 &ndash; nov 2022 &middot; remoto</span><span data-lang-el="en">Jan 2021 &ndash; Nov 2022 &middot; remote</span></span>
               </div>
-              <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="accordion-body">
-              <div data-lang-el="pt"><ul class="exp-bullets">
-                <li>Integrou a equipe de comunicação e redes sociais da <a href="https://prefeitura.sc.usp.br/projeto-traz-criancas-e-adolescentes-para-a-vida-universitaria/" target="_blank" rel="noopener">iniciativa universitária</a> voltada à democratização do ensino de tecnologia para jovens em situação de vulnerabilidade social.</li>
-              </ul></div>
-              <div data-lang-el="en"><ul class="exp-bullets">
-                <li>Joined the communications and social media team of a <a href="https://prefeitura.sc.usp.br/projeto-traz-criancas-e-adolescentes-para-a-vida-universitaria/" target="_blank" rel="noopener">university initiative</a> focused on broadening access to technology education for young people in socially vulnerable situations.</li>
-              </ul></div>
+              <ul data-lang-el="pt">
+                <li>Liderou a construção de um rastreador de assinaturas em tempo real, em Python, integrado à API da Clicksign e com dashboard web.</li>
+                <li>O rastreador substituiu o acompanhamento manual de milhares de documentos por mês e eliminou cerca de 3 a 5 horas diárias de controle.</li>
+                <li>Levantou requisitos com a operação, apresentou sistemas a gestores e heads, treinou usuários e negociou prioridades entre áreas.</li>
+                <li>Organizou em Power BI os dados do middle office e da formalização; os painéis eram usados por várias áreas e seus gestores.</li>
+                <li>Coordenou projetos de automação entre áreas e o acompanhamento técnico de novos estagiários.</li>
+                <li>Participou da modernização que migrou sistemas legados para AWS, React, Python, SQL e NoSQL e uniu mais de cinco fluxos num sistema único.</li>
+              </ul>
+              <ul data-lang-el="en">
+                <li>Led the build of a real-time signature tracker in Python, integrated with the Clicksign API and with a web dashboard.</li>
+                <li>The tracker replaced manual follow-up of thousands of documents a month and removed about 3 to 5 hours of daily tracking.</li>
+                <li>Gathered requirements with operations, presented systems to managers and department heads, trained users and negotiated priorities across teams.</li>
+                <li>Organized middle-office and formalization data in Power BI; the dashboards were used by several departments and their managers.</li>
+                <li>Coordinated automation projects across departments and the technical supervision of new interns.</li>
+                <li>Took part in a modernization that moved legacy systems to AWS, React, Python, SQL and NoSQL and merged more than five workflows into one system.</li>
+              </ul>
+              <p class="tools">Python, Clicksign API, Power BI, AWS, React, SQL, NoSQL</p>
             </div>
-          </details>
-        </article>
 
-      </div>
-    </section>
-
-    <section aria-labelledby="lideranca-h">
-      <h2 id="lideranca-h"><span data-lang-el="pt">Liderança &amp; Colegiados</span><span data-lang-el="en">Leadership &amp; Committees</span></h2>
-      <div class="exp-list">
-
-        <article class="exp-item">
-          <details class="accordion">
-            <summary class="accordion-toggle">
-              <div class="accordion-head">
-                <p class="exp-meta"><span data-lang-el="pt">Representação Institucional na USP</span><span data-lang-el="en">Institutional Representation at USP</span><span>2019 &ndash; 2023</span></p>
-                <p class="exp-role">
-                  <span data-lang-el="pt">Representante discente, 14 mandatos</span><span data-lang-el="en">Elected student representative, 14 terms</span>
-                </p>
+            <div>
+              <div class="head">
+                <h4>Summer Intern</h4>
+                <span class="date"><span data-lang-el="pt">jul 2020 &ndash; ago 2020 &middot; remoto</span><span data-lang-el="en">Jul 2020 &ndash; Aug 2020 &middot; remote</span></span>
               </div>
-              <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="accordion-body">
-              <div data-lang-el="pt"><ul class="exp-bullets">
-                <li>Eleito em 14 mandatos, entre titular e suplente, em seis colegiados e comissões da EESC e do ICMC, com direito a voto sobre regras de curso, orçamento e infraestrutura:</li>
-                <li>out/2022 – out/2023 · Comissão de Cooperação Nacional e Internacional (CCNInt), ICMC · titular</li>
-                <li>abr/2022 – abr/2023 · Comissão de Coordenação do Curso de Engenharia de Computação (CoC), EESC/ICMC · suplente</li>
-                <li>abr/2022 – abr/2023 · Comissão de Graduação (CG), ICMC · titular</li>
-                <li>abr/2022 – abr/2023 · Comissão Coordenadora do Curso de Engenharia de Computação (CoC), ICMC · suplente</li>
-                <li>out/2021 – out/2022 · Congregação, EESC · suplente</li>
-                <li>abr/2021 – abr/2022 · Comissão de Graduação (CG), EESC · suplente</li>
-                <li>mar/2021 – mar/2022 · Comissão de Planejamento Acadêmico do Campus (CPACad), Campus USP São Carlos · suplente</li>
-                <li>mar/2021 – mar/2022 · Comissão de Coordenação do Curso de Engenharia de Computação (CoC), EESC/ICMC · titular</li>
-                <li>mar/2021 – mar/2022 · Comissão de Graduação (CG), ICMC · titular</li>
-                <li>mar/2021 – mar/2022 · Comissão Coordenadora do Curso de Engenharia de Computação (CoC), ICMC · titular</li>
-                <li>out/2020 – out/2021 · Congregação, EESC · suplente</li>
-                <li>mar/2020 – mar/2021 · Comissão de Biblioteca, ICMC · titular</li>
-                <li>set/2019 – set/2020 · Comissão de Graduação (CG), ICMC · suplente</li>
-                <li>set/2019 – set/2020 · Congregação, ICMC · suplente</li>
-              </ul></div>
-              <div data-lang-el="en"><ul class="exp-bullets">
-                <li>Elected for 14 terms, as full or alternate member, on six EESC and ICMC boards and committees with voting power over course rules, budget and infrastructure:</li>
-                <li>Oct 2022 – Oct 2023 · National and International Cooperation Committee (CCNInt), ICMC · full member</li>
-                <li>Apr 2022 – Apr 2023 · Computer Engineering Course Coordination Committee (CoC), EESC/ICMC · alternate</li>
-                <li>Apr 2022 – Apr 2023 · Undergraduate Committee (CG), ICMC · full member</li>
-                <li>Apr 2022 – Apr 2023 · Computer Engineering Course Coordination Committee (CoC), ICMC · alternate</li>
-                <li>Oct 2021 – Oct 2022 · Congregation, EESC · alternate</li>
-                <li>Apr 2021 – Apr 2022 · Undergraduate Committee (CG), EESC · alternate</li>
-                <li>Mar 2021 – Mar 2022 · Campus Academic Planning Committee (CPACad), USP São Carlos campus · alternate</li>
-                <li>Mar 2021 – Mar 2022 · Computer Engineering Course Coordination Committee (CoC), EESC/ICMC · full member</li>
-                <li>Mar 2021 – Mar 2022 · Undergraduate Committee (CG), ICMC · full member</li>
-                <li>Mar 2021 – Mar 2022 · Computer Engineering Course Coordination Committee (CoC), ICMC · full member</li>
-                <li>Oct 2020 – Oct 2021 · Congregation, EESC · alternate</li>
-                <li>Mar 2020 – Mar 2021 · Library Committee, ICMC · full member</li>
-                <li>Sep 2019 – Sep 2020 · Undergraduate Committee (CG), ICMC · alternate</li>
-                <li>Sep 2019 – Sep 2020 · Congregation, ICMC · alternate</li>
-              </ul></div>
+              <ul data-lang-el="pt">
+                <li>Escreveu scripts em VBA, SQL Server e Python para automatizar tarefas do time de Seguros.</li>
+                <li>Corrigiu e migrou planilhas Excel/VBA ligadas ao SQL Server que tinham erros e furos de auditoria, conciliando os dados.</li>
+                <li>Gerou relatórios gerenciais da carteira de seguros e resseguros de uma empresa do grupo.</li>
+              </ul>
+              <ul data-lang-el="en">
+                <li>Wrote VBA, SQL Server and Python scripts to automate the Insurance team's tasks.</li>
+                <li>Fixed and migrated SQL Server-linked Excel/VBA spreadsheets with errors and audit gaps, reconciling the data.</li>
+                <li>Produced management reports on the insurance and reinsurance portfolio of a group company.</li>
+              </ul>
+              <p class="tools">VBA, SQL Server, Python, Excel</p>
             </div>
-          </details>
-        </article>
 
-        <article class="exp-item">
-          <details class="accordion">
-            <summary class="accordion-toggle">
-              <div class="accordion-head">
-                <p class="exp-meta"><span>SAEComp</span><span>2020 &ndash; 2022</span></p>
-                <p class="exp-role">
-                  <span data-lang-el="pt">Membro e Diretor de Eventos</span><span data-lang-el="en">Member &amp; Events Director</span>
-                </p>
-              </div>
-              <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="accordion-body">
-              <div data-lang-el="pt"><ul class="exp-bullets">
-                <li>Membro (jan&ndash;dez/2020); Diretor de Eventos (jan/2021&ndash;jan/2022), planejando, gerenciando e executando atividades voltadas aos estudantes; novamente membro (fev&ndash;out/2022).</li>
-              </ul></div>
-              <div data-lang-el="en"><ul class="exp-bullets">
-                <li>Member (Jan&ndash;Dec 2020); Events Director (Jan 2021&ndash;Jan 2022), planning, managing, and running student-focused activities; member again (Feb&ndash;Oct 2022).</li>
-              </ul></div>
-            </div>
-          </details>
-        </article>
-
-        <article class="exp-item">
-          <details class="accordion">
-            <summary class="accordion-toggle">
-              <div class="accordion-head">
-                <p class="exp-meta"><span data-lang-el="pt">Comitê do Cinquentenário do ICMC</span><span data-lang-el="en">ICMC 50th Anniversary Committee</span><span>2020 &ndash; 2021</span></p>
-                <p class="exp-role">
-                  <span data-lang-el="pt">Coordenador Discente do Comitê Executivo</span><span data-lang-el="en">Student Coordinator of the Executive Committee</span>
-                </p>
-              </div>
-              <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="accordion-body">
-              <div data-lang-el="pt"><ul class="exp-bullets">
-                <li>Representando o corpo estudantil na tomada de decisões e na estruturação das comemorações históricas de meio século do instituto.</li>
-              </ul></div>
-              <div data-lang-el="en"><ul class="exp-bullets">
-                <li>Represented the student body in decision-making and in organizing the institute's 50th-anniversary celebrations.</li>
-              </ul></div>
-            </div>
-          </details>
-        </article>
-
-        <article class="exp-item">
-          <details class="accordion">
-            <summary class="accordion-toggle">
-              <div class="accordion-head">
-                <p class="exp-meta"><span data-lang-el="pt">SEnC (Semana da Engenharia de Computação)</span><span data-lang-el="en">SEnC (Computer Engineering Week)</span><span>2023</span></p>
-                <p class="exp-role">
-                  <span data-lang-el="pt">Colaborador na organização</span><span data-lang-el="en">Event organization contributor</span>
-                </p>
-              </div>
-              <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="accordion-body">
-              <div data-lang-el="pt"><ul class="exp-bullets">
-                <li>Articulou a participação de empresas em palestras, processos seletivos e ações de captação técnica junto aos estudantes, incluindo o BTG Pactual, onde atuava.</li>
-              </ul></div>
-              <div data-lang-el="en"><ul class="exp-bullets">
-                <li>Coordinated company participation in talks, recruitment processes, and technical outreach activities with students, including BTG Pactual, where he worked at the time.</li>
-              </ul></div>
-            </div>
-          </details>
-        </article>
-
-        <article class="exp-item">
-          <details class="accordion">
-            <summary class="accordion-toggle">
-              <div class="accordion-head">
-                <p class="exp-meta"><span data-lang-el="pt">Olimpíadas e competições científicas</span><span data-lang-el="en">Scientific olympiads &amp; competitions</span></p>
-                <p class="exp-role">
-                  <span data-lang-el="pt">Conquistas acadêmicas</span><span data-lang-el="en">Academic achievements</span>
-                </p>
-              </div>
-              <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="accordion-body">
-              <div data-lang-el="pt"><ul class="exp-bullets">
-                <li>Menção Honrosa na Olimpíada Brasileira de Física (OBF), 3ª série (2015).</li>
-                <li>Certificado de participação na International Mathematics Competition for University Students (IMC), integrando a equipe da USP em 2020 e 2021 (67º lugar global em 2021).</li>
-              </ul></div>
-              <div data-lang-el="en"><ul class="exp-bullets">
-                <li>Honorable Mention, Brazilian Physics Olympiad (OBF), 3rd year (2015).</li>
-                <li>Participation certificate, International Mathematics Competition for University Students (IMC), as part of the USP team in 2020 and 2021 (team placed 67th globally in 2021).</li>
-              </ul></div>
-            </div>
-          </details>
+          </div>
         </article>
 
       </div>
     </section>
 
-    <section aria-labelledby="destaques-h">
-      <h2 id="destaques-h"><span data-lang-el="pt">Destaques</span><span data-lang-el="en">Highlights</span></h2>
-      <div class="cards">
-        <div class="card">
-          <p class="kicker"><span data-lang-el="pt">Projeto</span><span data-lang-el="en">Project</span></p>
-          <h3>felinet</h3>
-          <div data-lang-el="pt"><p>Pipeline de visão computacional em 4 fases para reidentificação individual de gatos comunitários: 97,3% de acurácia na detecção, 72,0% Top-1 na reidentificação. É o código por trás do meu TCC.</p></div>
-          <div data-lang-el="en"><p>A 4-stage computer vision pipeline for individual re-identification of community cats: 97.3% detection accuracy, 72.0% Top-1 re-identification accuracy. This is the code behind my undergraduate thesis.</p></div>
-          <a href="https://github.com/felipiadenildo/felinet" target="_blank" rel="noopener"><span data-lang-el="pt">Ver repositório</span><span data-lang-el="en">View repository</span> &#8599;</a>
-        </div>
-        <div class="card">
-          <p class="kicker"><span data-lang-el="pt">Projeto</span><span data-lang-el="en">Project</span></p>
-          <h3>Scaffold</h3>
-          <div data-lang-el="pt"><p>Sistema de rotina e ambiente para TDAH, pensado tanto para quem tem o diagnóstico quanto para quem apoia. Inclui um manual de referência (Astro + Starlight) e uma plataforma web (React + Vite) com planejador diário, impressos e recursos complementares.</p></div>
-          <div data-lang-el="en"><p>A routine and environment system for ADHD, built both for people with the diagnosis and for those who support them. Includes a reference manual (Astro + Starlight) and a web platform (React + Vite) with a daily planner, printables, and supporting resources.</p></div>
-          <a href="https://github.com/felipiadenildo/scaffold" target="_blank" rel="noopener"><span data-lang-el="pt">Ver repositório</span><span data-lang-el="en">View repository</span> &#8599;</a>
-        </div>
-        <div class="card">
-          <p class="kicker"><span data-lang-el="pt">Projeto para cliente</span><span data-lang-el="en">Client project</span></p>
-          <h3><span data-lang-el="pt">Site institucional de advocacia</span><span data-lang-el="en">Law firm website</span></h3>
-          <div data-lang-el="pt"><p>Site institucional desenvolvido para uma advogada (Juliana).</p></div>
-          <div data-lang-el="en"><p>Institutional website built for a lawyer (Juliana).</p></div>
-          <a href="https://github.com/felipiadenildo/site-advogada-juliana" target="_blank" rel="noopener"><span data-lang-el="pt">Ver repositório</span><span data-lang-el="en">View repository</span> &#8599;</a>
-        </div>
-        <div class="card">
-          <p class="kicker"><span data-lang-el="pt">Voluntariado</span><span data-lang-el="en">Volunteering</span></p>
-          <h3>Gatos do C2</h3>
-          <div data-lang-el="pt"><p>Membro fundador do projeto de extensão da USP São Carlos dedicado ao bem-estar e controle populacional ético (método CED) da colônia de gatos do campus.</p></div>
-          <div data-lang-el="en"><p>Founding member of the USP São Carlos extension project focused on the welfare and ethical population control (TNR method) of the campus's cat colony.</p></div>
-          <a href="https://www.instagram.com/gatosdoc2/" target="_blank" rel="noopener">@gatosdoc2 &#8599;</a>
-        </div>
+    <section id="formacao" aria-labelledby="formacao-h">
+      <h2 id="formacao-h"><span data-lang-el="pt">Formação</span><span data-lang-el="en">Education</span></h2>
+      <div class="entries">
+
+        <article class="entry">
+          <div class="head">
+            <h3><span data-lang-el="pt">MBA em Engenharia de Software</span><span data-lang-el="en">MBA in Software Engineering</span></h3>
+            <span class="date"><span data-lang-el="pt">out 2026 &ndash; 2028</span><span data-lang-el="en">Oct 2026 &ndash; 2028</span></span>
+          </div>
+          <p class="org">USP/Esalq &middot; <span data-lang-el="pt">EaD, em andamento</span><span data-lang-el="en">online, in progress</span></p>
+          <p class="desc"><span data-lang-el="pt">Pós-graduação lato sensu em cloud e DevOps, dados e IA aplicada, e arquitetura de software.</span><span data-lang-el="en">Graduate certificate in cloud and DevOps, data and applied AI, and software architecture.</span></p>
+        </article>
+
+        <article class="entry">
+          <div class="head">
+            <h3><span data-lang-el="pt">Bacharelado em Engenharia de Computação</span><span data-lang-el="en">B.S. in Computer Engineering</span></h3>
+            <span class="date"><span data-lang-el="pt">fev 2019 &ndash; jul 2026</span><span data-lang-el="en">Feb 2019 &ndash; Jul 2026</span></span>
+          </div>
+          <p class="org"><span data-lang-el="pt">Universidade de São Paulo, EESC e ICMC &middot; São Carlos, SP</span><span data-lang-el="en">University of São Paulo, EESC and ICMC &middot; São Carlos, Brazil</span></p>
+          <p class="desc"><span data-lang-el="pt">TCC em visão computacional, orientado pelo Prof. Dr. Matheus Machado dos Santos (<a href="#tcc">detalhes em Pesquisa</a>).</span><span data-lang-el="en">Thesis in computer vision, advised by Prof. Matheus Machado dos Santos (<a href="#tcc">details under Research</a>).</span></p>
+        </article>
+
+        <article class="entry">
+          <div class="head">
+            <h3><span data-lang-el="pt">Ciências Náuticas, um semestre (não concluído)</span><span data-lang-el="en">Nautical Sciences, one semester (not completed)</span></h3>
+            <span class="date"><span data-lang-el="pt">jan 2018 &ndash; jun 2018</span><span data-lang-el="en">Jan 2018 &ndash; Jun 2018</span></span>
+          </div>
+          <p class="org"><span data-lang-el="pt">Escola de Formação de Oficiais da Marinha Mercante (EFOMM) &middot; Belém, PA</span><span data-lang-el="en">Merchant Marine Officer Training School (EFOMM) &middot; Belém, Brazil</span></p>
+        </article>
+
+        <article class="entry">
+          <div class="head">
+            <h3><span data-lang-el="pt">Engenharia Mecânica, um semestre (não concluído)</span><span data-lang-el="en">Mechanical Engineering, one semester (not completed)</span></h3>
+            <span class="date"><span data-lang-el="pt">jul 2015 &ndash; dez 2015</span><span data-lang-el="en">Jul 2015 &ndash; Dec 2015</span></span>
+          </div>
+          <p class="org"><span data-lang-el="pt">Universidade Federal do Piauí (UFPI) &middot; Teresina, PI</span><span data-lang-el="en">Federal University of Piauí (UFPI) &middot; Teresina, Brazil</span></p>
+        </article>
+
       </div>
     </section>
 
-    <section aria-labelledby="cv-h">
-      <h2 id="cv-h"><span data-lang-el="pt">Currículo &amp; Carta</span><span data-lang-el="en">Résumé &amp; Cover Letter</span></h2>
-      <div class="cv-options">
-        <div class="cv-card">
-          <h3><span data-lang-el="pt">Currículo</span><span data-lang-el="en">Résumé</span></h3>
-          <div data-lang-el="pt"><p>Versão única, com português e inglês no mesmo PDF.</p></div>
-          <div data-lang-el="en"><p>Single PDF with both Portuguese and English.</p></div>
-          <a class="download" href="cv/felipi-sousa-cv-bilingual.pdf" download>
-            <span data-lang-el="pt">Baixar PDF</span><span data-lang-el="en">Download PDF</span> &#8595;
-          </a>
-        </div>
-        <div class="cv-card">
-          <h3><span data-lang-el="pt">Carta de apresentação</span><span data-lang-el="en">Cover letter</span></h3>
-          <div data-lang-el="pt"><p>Versão geral, também com português e inglês no mesmo PDF.</p></div>
-          <div data-lang-el="en"><p>General version, also with both languages in the same PDF.</p></div>
-          <a class="download" href="cv/felipi-sousa-carta-bilingual.pdf" download>
-            <span data-lang-el="pt">Baixar PDF</span><span data-lang-el="en">Download PDF</span> &#8595;
-          </a>
-        </div>
+    <section id="pesquisa" aria-labelledby="pesquisa-h">
+      <h2 id="pesquisa-h"><span data-lang-el="pt">Pesquisa e projetos</span><span data-lang-el="en">Research and projects</span></h2>
+      <div class="entries">
+
+        <article class="entry" id="tcc">
+          <div class="head">
+            <h3><span data-lang-el="pt">Trabalho de Conclusão de Curso</span><span data-lang-el="en">Undergraduate thesis</span></h3>
+            <span class="date">2026</span>
+          </div>
+          <p class="org"><span data-lang-el="pt"><em>Estudo e Concepção de um Sistema de Monitoramento e Apoio ao Manejo por Visão Computacional para a Colônia de Gatos da USP São Carlos</em>. Orientador: Prof. Dr. Matheus Machado dos Santos.</span><span data-lang-el="en"><em>Study and Design of a Computer Vision System for Monitoring and Supporting the Management of the USP São Carlos Cat Colony</em>. Advisor: Prof. Matheus Machado dos Santos.</span></p>
+          <p class="desc"><span data-lang-el="pt">Estudo e concepção de um sistema de câmeras e visão computacional para acompanhar a colônia de gatos do campus. Define o hardware de captura nos pontos de alimentação e um pipeline em quatro fases: ingestão, detecção de fauna, classificação de espécie e reidentificação individual. Usa os modelos MegaDetector, SpeciesNet e MegaDescriptor, com revisão humana nos casos incertos e desfoque de pessoas (LGPD). Avaliado em bases públicas (Felidae, PetFace, Kaggle Cats). O tema veio do projeto de extensão Gatos do C2.</span><span data-lang-el="en">Study and design of a camera and computer vision system to monitor the campus cat colony. It specifies the capture hardware for the feeding points and a four-stage pipeline: ingestion, wildlife detection, species classification and individual re-identification. It uses the MegaDetector, SpeciesNet and MegaDescriptor models, with human review of uncertain cases. People are blurred to comply with LGPD, Brazil's data protection law. Evaluated on public datasets (Felidae, PetFace, Kaggle Cats). The topic came from the Gatos do C2 extension project.</span></p>
+          <p class="tools"><a href="https://github.com/felipiadenildo/felinet/blob/main/docs/monografia/monografia_revisada_2026-10.pdf" target="_blank" rel="noopener"><span data-lang-el="pt">Monografia revisada (PDF, out 2026, em português)</span><span data-lang-el="en">Revised thesis (PDF, Oct 2026, in Portuguese)</span></a> &middot; <a href="https://github.com/felipiadenildo/felinet" target="_blank" rel="noopener"><span data-lang-el="pt">Código (felinet)</span><span data-lang-el="en">Code (felinet)</span></a> &middot; Python, PyTorch</p>
+        </article>
+
+        <article class="entry">
+          <div class="head">
+            <h3><span data-lang-el="pt">Iniciação científica, Projeto Memória Virtual</span><span data-lang-el="en">Undergraduate research, Virtual Memory Project</span></h3>
+            <span class="date"><span data-lang-el="pt">set 2020 &ndash; set 2021</span><span data-lang-el="en">Sep 2020 &ndash; Sep 2021</span></span>
+          </div>
+          <p class="org"><span data-lang-el="pt">Programa Unificado de Bolsas (PUB), ICMC-USP &middot; orientadora: Profa. Dra. Elisa Yumi Nakagawa</span><span data-lang-el="en">Unified Scholarship Program (PUB), ICMC-USP &middot; advisor: Prof. Elisa Yumi Nakagawa</span></p>
+          <p class="desc"><span data-lang-el="pt">Engenharia e desenvolvimento de um <a href="https://mff.icmc.usp.br/historia" target="_blank" rel="noopener">sistema web gratuito</a> que reúne dados sobre bens de acervos históricos brasileiros.</span><span data-lang-el="en">Engineering and development of a <a href="https://mff.icmc.usp.br/historia" target="_blank" rel="noopener">free web system</a> that gathers data on items in Brazilian historical collections.</span></p>
+        </article>
+
+        <article class="entry">
+          <div class="head">
+            <h3><a href="https://github.com/felipiadenildo/site-advogada-juliana" target="_blank" rel="noopener"><span data-lang-el="pt">Site de escritório de advocacia</span><span data-lang-el="en">Law firm website</span></a></h3>
+            <span class="date">Freelance</span>
+          </div>
+          <p class="desc"><span data-lang-el="pt">Landing page para um escritório de direito previdenciário.</span><span data-lang-el="en">Landing page for a social security law firm.</span></p>
+          <p class="tools">Next.js, TypeScript, Tailwind, Vercel</p>
+        </article>
+
       </div>
     </section>
 
-    <section aria-labelledby="contato-h" class="contact-section">
-      <h2 id="contato-h"><span data-lang-el="pt">Contato</span><span data-lang-el="en">Contact</span></h2>
-      <ul class="links">
-        <li><a href="https://www.linkedin.com/in/felipiadenildo/" target="_blank" rel="noopener">LinkedIn <span class="arrow">&#8599;</span></a></li>
-        <li><a href="https://github.com/felipiadenildo" target="_blank" rel="noopener">GitHub <span class="arrow">&#8599;</span></a></li>
-        <li><a href="https://www.instagram.com/felipiadenildo/" target="_blank" rel="noopener">Instagram <span class="arrow">&#8599;</span></a></li>
-        <li><a href="weixin://dl/chat?felipiadenildo" target="_blank" rel="noopener">WeChat <span class="arrow">&#8599;</span></a></li>
-        <li><a href="mailto:felipiadenildo@gmail.com">Email <span class="arrow">&#8599;</span></a></li>
+    <section id="atividades" aria-labelledby="atividades-h">
+      <h2 id="atividades-h"><span data-lang-el="pt">Extensão, representação e ensino</span><span data-lang-el="en">Service, student government and teaching</span></h2>
+      <div class="entries">
+
+        <article class="entry">
+          <div class="head">
+            <h3><span data-lang-el="pt">Membro fundador e voluntário, Gatos do C2</span><span data-lang-el="en">Founding member and volunteer, Gatos do C2</span></h3>
+            <span class="date"><span data-lang-el="pt">jul 2022 &ndash; hoje</span><span data-lang-el="en">Jul 2022 &ndash; now</span></span>
+          </div>
+          <p class="org"><span data-lang-el="pt">Projeto de extensão da USP São Carlos</span><span data-lang-el="en">USP São Carlos extension project</span> &middot; <a href="https://www.instagram.com/gatosdoc2/" target="_blank" rel="noopener">@gatosdoc2</a></p>
+          <ul data-lang-el="pt">
+            <li>Ajudou a fundar o grupo de alunos e funcionários que virou projeto de extensão para o manejo ético da colônia de gatos do campus.</li>
+            <li>Usa o método CED (capturar, esterilizar, devolver) com a ONG Amigos Salvando Amigos e protetores da cidade. Mais de 50 animais castrados ou adotados.</li>
+            <li>Cuida da logística, dos dados da população e dos encaminhamentos veterinários.</li>
+            <li>Deu palestras de educação ambiental no <a href="https://saocarlos.usp.br/palestra-conscientiza-alunos-do-projeto-pequeno-cidadao-sobre-respeito-e-bem-estar-animal/" target="_blank" rel="noopener">Projeto Pequeno Cidadão</a>.</li>
+          </ul>
+          <ul data-lang-el="en">
+            <li>Helped start a group of students and staff that became an extension project for the ethical management of the campus cat colony.</li>
+            <li>Uses trap-neuter-return with the NGO Amigos Salvando Amigos and local caregivers. Over 50 animals neutered or adopted.</li>
+            <li>Handles logistics, population data and veterinary referrals.</li>
+            <li>Gave environmental education talks at <a href="https://saocarlos.usp.br/palestra-conscientiza-alunos-do-projeto-pequeno-cidadao-sobre-respeito-e-bem-estar-animal/" target="_blank" rel="noopener">Projeto Pequeno Cidadão</a>.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="head">
+            <h3><span data-lang-el="pt">Representante discente eleito, 14 mandatos</span><span data-lang-el="en">Elected student representative, 14 terms</span></h3>
+            <span class="date">2019 &ndash; 2023</span>
+          </div>
+          <p class="org">USP &middot; EESC, ICMC <span data-lang-el="pt">e campus de São Carlos</span><span data-lang-el="en">and São Carlos campus</span></p>
+          <p class="desc"><span data-lang-el="pt">Titular ou suplente em seis colegiados com voto sobre regras de curso, orçamento e infraestrutura, como a Congregação e a Comissão de Graduação.</span><span data-lang-el="en">Full or alternate member of six voting boards that decide course rules, budget and infrastructure, including the Congregation and the Undergraduate Committee.</span></p>
+          <details class="more">
+            <summary><span data-lang-el="pt">Ver os 14 mandatos</span><span data-lang-el="en">See all 14 terms</span></summary>
+            <ul data-lang-el="pt">
+              <li>out/2022 &ndash; out/2023 &middot; Comissão de Cooperação Nacional e Internacional (CCNInt), ICMC &middot; titular</li>
+              <li>abr/2022 &ndash; abr/2023 &middot; Comissão de Coordenação do Curso de Engenharia de Computação (CoC), EESC/ICMC &middot; suplente</li>
+              <li>abr/2022 &ndash; abr/2023 &middot; Comissão de Graduação (CG), ICMC &middot; titular</li>
+              <li>abr/2022 &ndash; abr/2023 &middot; Comissão Coordenadora do Curso de Engenharia de Computação (CoC), ICMC &middot; suplente</li>
+              <li>out/2021 &ndash; out/2022 &middot; Congregação, EESC &middot; suplente</li>
+              <li>abr/2021 &ndash; abr/2022 &middot; Comissão de Graduação (CG), EESC &middot; suplente</li>
+              <li>mar/2021 &ndash; mar/2022 &middot; Comissão de Planejamento Acadêmico do Campus (CPACad), USP São Carlos &middot; suplente</li>
+              <li>mar/2021 &ndash; mar/2022 &middot; Comissão de Coordenação do Curso de Engenharia de Computação (CoC), EESC/ICMC &middot; titular</li>
+              <li>mar/2021 &ndash; mar/2022 &middot; Comissão de Graduação (CG), ICMC &middot; titular</li>
+              <li>mar/2021 &ndash; mar/2022 &middot; Comissão Coordenadora do Curso de Engenharia de Computação (CoC), ICMC &middot; titular</li>
+              <li>out/2020 &ndash; out/2021 &middot; Congregação, EESC &middot; suplente</li>
+              <li>mar/2020 &ndash; mar/2021 &middot; Comissão de Biblioteca, ICMC &middot; titular</li>
+              <li>set/2019 &ndash; set/2020 &middot; Comissão de Graduação (CG), ICMC &middot; suplente</li>
+              <li>set/2019 &ndash; set/2020 &middot; Congregação, ICMC &middot; suplente</li>
+            </ul>
+            <ul data-lang-el="en">
+              <li>Oct 2022 &ndash; Oct 2023 &middot; National and International Cooperation Committee (CCNInt), ICMC &middot; full member</li>
+              <li>Apr 2022 &ndash; Apr 2023 &middot; Computer Engineering Course Coordination Committee (CoC), EESC/ICMC &middot; alternate</li>
+              <li>Apr 2022 &ndash; Apr 2023 &middot; Undergraduate Committee (CG), ICMC &middot; full member</li>
+              <li>Apr 2022 &ndash; Apr 2023 &middot; Computer Engineering Course Coordination Committee (CoC), ICMC &middot; alternate</li>
+              <li>Oct 2021 &ndash; Oct 2022 &middot; Congregation, EESC &middot; alternate</li>
+              <li>Apr 2021 &ndash; Apr 2022 &middot; Undergraduate Committee (CG), EESC &middot; alternate</li>
+              <li>Mar 2021 &ndash; Mar 2022 &middot; Campus Academic Planning Committee (CPACad), USP São Carlos &middot; alternate</li>
+              <li>Mar 2021 &ndash; Mar 2022 &middot; Computer Engineering Course Coordination Committee (CoC), EESC/ICMC &middot; full member</li>
+              <li>Mar 2021 &ndash; Mar 2022 &middot; Undergraduate Committee (CG), ICMC &middot; full member</li>
+              <li>Mar 2021 &ndash; Mar 2022 &middot; Computer Engineering Course Coordination Committee (CoC), ICMC &middot; full member</li>
+              <li>Oct 2020 &ndash; Oct 2021 &middot; Congregation, EESC &middot; alternate</li>
+              <li>Mar 2020 &ndash; Mar 2021 &middot; Library Committee, ICMC &middot; full member</li>
+              <li>Sep 2019 &ndash; Sep 2020 &middot; Undergraduate Committee (CG), ICMC &middot; alternate</li>
+              <li>Sep 2019 &ndash; Sep 2020 &middot; Congregation, ICMC &middot; alternate</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="entry">
+          <div class="head">
+            <h3><span data-lang-el="pt">Organização, Semana da Engenharia de Computação (SEnC)</span><span data-lang-el="en">Organizing team, Computer Engineering Week (SEnC)</span></h3>
+            <span class="date">2021, 2023</span>
+          </div>
+          <p class="desc"><span data-lang-el="pt">Trouxe empresas para palestras e processos seletivos. Nas duas edições, levou o BTG Pactual, onde trabalhava, com gestores; em 2023 também com patrocínio. Isso abriu vagas de estágio para alunos do curso.</span><span data-lang-el="en">Brought companies in for talks and recruiting. In both editions, brought in BTG Pactual, then my employer, with its managers, and in 2023 also as a sponsor. This opened internships for students in the program.</span></p>
+        </article>
+
+        <article class="entry">
+          <div class="head">
+            <h3><span data-lang-el="pt">Diretor de Eventos, SAEComp</span><span data-lang-el="en">Events Director, SAEComp</span></h3>
+            <span class="date">2020 &ndash; 2022</span>
+          </div>
+          <p class="desc"><span data-lang-el="pt">Secretaria acadêmica da Engenharia de Computação. Diretor de Eventos de jan/2021 a jan/2022; membro em 2020 e de fev a out/2022.</span><span data-lang-el="en">Computer Engineering student association. Events Director from Jan 2021 to Jan 2022; member in 2020 and from Feb to Oct 2022.</span></p>
+        </article>
+
+        <article class="entry">
+          <div class="head">
+            <h3><span data-lang-el="pt">Coordenador discente, Comitê do Cinquentenário do ICMC</span><span data-lang-el="en">Student coordinator, ICMC 50th Anniversary Committee</span></h3>
+            <span class="date">2020 &ndash; 2021</span>
+          </div>
+          <p class="desc"><span data-lang-el="pt">Representou os alunos no comitê executivo das comemorações de 50 anos do instituto.</span><span data-lang-el="en">Represented students on the executive committee for the institute's 50th anniversary.</span></p>
+        </article>
+
+        <article class="entry">
+          <div class="head">
+            <h3><span data-lang-el="pt">Equipe de comunicação, Projeto Semente</span><span data-lang-el="en">Communications team, Projeto Semente</span></h3>
+            <span class="date"><span data-lang-el="pt">abr 2020 &ndash; dez 2020</span><span data-lang-el="en">Apr 2020 &ndash; Dec 2020</span></span>
+          </div>
+          <p class="desc"><span data-lang-el="pt"><a href="https://prefeitura.sc.usp.br/projeto-traz-criancas-e-adolescentes-para-a-vida-universitaria/" target="_blank" rel="noopener">Iniciativa da USP São Carlos</a> de ensino de tecnologia para crianças e jovens em situação de vulnerabilidade social.</span><span data-lang-el="en"><a href="https://prefeitura.sc.usp.br/projeto-traz-criancas-e-adolescentes-para-a-vida-universitaria/" target="_blank" rel="noopener">USP São Carlos initiative</a> teaching technology to children and teenagers in vulnerable communities.</span></p>
+        </article>
+
+        <article class="entry">
+          <div class="head">
+            <h3><span data-lang-el="pt">Monitor e tutor de Matemática, Física e Química</span><span data-lang-el="en">Math, Physics and Chemistry tutor</span></h3>
+            <span class="date">2017 &ndash; 2018</span>
+          </div>
+          <p class="desc"><span data-lang-el="pt">Monitor no cursinho Objetivo Teresina (2017) e professor particular (2018), em Teresina, PI.</span><span data-lang-el="en">Tutor at the Objetivo Teresina prep school (2017) and private tutor (2018), in Teresina, Brazil.</span></p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="premios" aria-labelledby="premios-h">
+      <h2 id="premios-h"><span data-lang-el="pt">Prêmios e competições</span><span data-lang-el="en">Awards and competitions</span></h2>
+      <ul class="list" data-lang-el="pt">
+        <li><div class="head"><span>International Mathematics Competition for University Students (IMC), participação pela equipe da USP</span><span class="date">2021</span></div></li>
+        <li><div class="head"><span>Olimpíada Brasileira de Matemática, Nível Universitário: classificado para a 2ª fase</span><span class="date">2019</span></div></li>
+        <li><div class="head"><span>Olimpíada Piauiense de Química: medalha de prata</span><span class="date">2017</span></div></li>
+        <li><div class="head"><span>Olimpíada Brasileira de Física, 3ª série: menção honrosa</span><span class="date">2015</span></div></li>
+      </ul>
+      <ul class="list" data-lang-el="en">
+        <li><div class="head"><span>International Mathematics Competition for University Students (IMC), USP team</span><span class="date">2021</span></div></li>
+        <li><div class="head"><span>Brazilian Mathematical Olympiad, university level: qualified for the second round</span><span class="date">2019</span></div></li>
+        <li><div class="head"><span>Piauí State Chemistry Olympiad: silver medal</span><span class="date">2017</span></div></li>
+        <li><div class="head"><span>Brazilian Physics Olympiad, final year of high school: honorable mention</span><span class="date">2015</span></div></li>
       </ul>
     </section>
 
+
     <footer>
-      <span class="status"><span data-lang-el="pt">Obrigado pela visita.</span><span data-lang-el="en">Thanks for stopping by.</span></span>
-      <span>2026</span>
+      <span>Felipi Adenildo Soares Sousa</span>
+      <span><span data-lang-el="pt">Atualizado em dezembro de 2026</span><span data-lang-el="en">Updated December 2026</span></span>
     </footer>
-  </div>
-  </div>
+  </main>
+</div>
 
 <script>
 (function(){
   var root = document.documentElement;
-  var STORAGE_KEY = 'felipi-site-lang';
-  function applyLang(lang){
+  function setLang(lang){
     root.setAttribute('data-lang', lang);
-    root.setAttribute('lang', lang === 'en' ? 'en' : 'pt-BR');
-    document.querySelectorAll('.langtoggle button').forEach(function(btn){
-      btn.setAttribute('aria-pressed', btn.getAttribute('data-set') === lang ? 'true' : 'false');
+    root.setAttribute('lang', lang === 'pt' ? 'pt-BR' : 'en');
+    document.querySelectorAll('.langtoggle button').forEach(function(b){
+      b.setAttribute('aria-pressed', b.getAttribute('data-set') === lang ? 'true' : 'false');
     });
-    try{ localStorage.setItem(STORAGE_KEY, lang); }catch(e){}
   }
-  document.querySelectorAll('.langtoggle button').forEach(function(btn){
-    btn.addEventListener('click', function(){ applyLang(btn.getAttribute('data-set')); });
+  setLang(root.getAttribute('data-lang') || 'en');
+  document.querySelectorAll('.langtoggle button').forEach(function(b){
+    b.addEventListener('click', function(){
+      var lang = b.getAttribute('data-set');
+      setLang(lang);
+      try{ localStorage.setItem('felipi-site-lang', lang); }catch(e){}
+    });
   });
-  var saved = null;
-  try{ saved = localStorage.getItem(STORAGE_KEY); }catch(e){}
-  applyLang(saved === 'pt' ? 'pt' : 'en');
-})();
-</script>
-<script>
-(function(){
-  var toggle = document.getElementById('theme-toggle');
-  var THEME_KEY = 'felipi-site-theme';
-  var root = document.documentElement;
-  function applyTheme(theme){
-    if(theme === 'dark' || theme === 'light'){
-      root.setAttribute('data-theme', theme);
-      try{ localStorage.setItem(THEME_KEY, theme); }catch(e){}
-    }
+
+  document.getElementById('theme-toggle').addEventListener('click', function(){
+    var current = root.getAttribute('data-theme') ||
+      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    var next = current === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try{ localStorage.setItem('felipi-site-theme', next); }catch(e){}
+  });
+
+  /* mark the section in view in the top bar */
+  var links = {};
+  document.querySelectorAll('.tb-nav a').forEach(function(a){ links[a.getAttribute('href').slice(1)] = a; });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          Object.keys(links).forEach(function(k){ links[k].classList.toggle('active', k === e.target.id); });
+        }
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('main section[id]').forEach(function(s){ io.observe(s); });
   }
-  var saved = null;
-  try{ saved = localStorage.getItem(THEME_KEY); }catch(e){}
-  if(saved){ applyTheme(saved); }
-  if(toggle){
-    toggle.addEventListener('click', function(){
-      var current = root.getAttribute('data-theme');
-      if(!current){
-        current = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-      }
-      applyTheme(current === 'dark' ? 'light' : 'dark');
-    });
-  }
-})();
-</script>
-<script src="content/easter-egg.js"></script>
-<script>
-// Gentle reveal-on-scroll. No-ops (sections stay visible) if IntersectionObserver
-// is unsupported, since the CSS only hides sections under prefers-reduced-motion: no-preference.
-(function(){
-  var sections = document.querySelectorAll('section');
-  if(!('IntersectionObserver' in window)){
-    sections.forEach(function(s){ s.classList.add('in-view'); });
-    return;
-  }
-  document.documentElement.classList.add('js-reveal');
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(entry){
-      if(entry.isIntersecting){
-        entry.target.classList.add('in-view');
-        io.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-  sections.forEach(function(s){ io.observe(s); });
-})();
-</script>
-<script>
-// Smart sticky nav: hides on scroll down, reappears on scroll up.
-(function(){
-  var topbar = document.querySelector('.topbar');
-  if(!topbar) return;
-  var lastY = window.scrollY;
-  var ticking = false;
-  function onScroll(){
-    var y = window.scrollY;
-    if(y > lastY && y > 80){ topbar.classList.add('nav-hidden'); }
-    else{ topbar.classList.remove('nav-hidden'); }
-    lastY = y;
-    ticking = false;
-  }
-  window.addEventListener('scroll', function(){
-    if(!ticking){ window.requestAnimationFrame(onScroll); ticking = true; }
-  }, { passive: true });
 })();
 </script>
 </body>

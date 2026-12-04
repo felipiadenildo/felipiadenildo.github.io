@@ -8,16 +8,11 @@ Source for [felipiadenildo.github.io](https://felipiadenildo.github.io), my pers
 
 ### Pages
 
-- `index.html` — home, the only page linked from navigation. Full résumé and cover
-  letter content embedded inline (progressive disclosure via `<details>`), light/dark
-  toggle, English/Portuguese toggle.
-- `historia.html`, `blog.html`, `listas.html` — kept live at their own URLs (each
-  `noindex`) but not linked from anywhere; not part of the active site.
-- `cv/` — the two general downloads linked from the home page: bilingual CV and
-  bilingual cover letter (English and Portuguese in the same PDF).
+- `index.html` — the site: one page with everything (experience, education, projects,
+  activities, awards, skills), light/dark toggle, English/Portuguese toggle.
+- `cv/` — the bilingual CV (English and Portuguese in the same PDF) linked from the page.
 
-Every page has a language toggle (`data-lang-el` attributes in the HTML). `index.html`
-has its own inline toggle script; the older pages share `content/render.js`.
+The language toggle uses `data-lang-el` attributes in the HTML and an inline script.
 
 ### Running it locally
 
@@ -35,17 +30,11 @@ Fonte do [felipiadenildo.github.io](https://felipiadenildo.github.io), meu site 
 
 ### Páginas
 
-- `index.html` — início, única página presente na navegação. Currículo e carta de
-  apresentação completos embutidos ali (progressive disclosure via `<details>`),
-  alternância de tema claro/escuro e de idioma PT/EN.
-- `historia.html`, `blog.html`, `listas.html` — continuam no ar por URL direta (cada
-  uma com `noindex`), mas sem link em lugar nenhum; não fazem parte do site ativo.
-- `cv/` — os dois downloads gerais linkados na home: CV bilíngue e carta bilíngue
-  (inglês e português no mesmo PDF).
+- `index.html` — o site: uma página com tudo (experiência, formação, projetos,
+  atividades, prêmios, competências), tema claro/escuro e idioma PT/EN.
+- `cv/` — o CV bilíngue (inglês e português no mesmo PDF) linkado na página.
 
-Toda página tem alternância de idioma (atributos `data-lang-el` no HTML). O
-`index.html` tem seu próprio script de alternância; as páginas mais antigas
-compartilham `content/render.js`.
+A alternância de idioma usa atributos `data-lang-el` no HTML e um script inline.
 
 ### Rodando localmente
 

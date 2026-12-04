@@ -1,6 +1,6 @@
 ---
 name: site-maintenance
-description: Manutenção do site pessoal estático (felipiadenildo.github.io) — HTML, CSS e JavaScript puros, sem build e sem framework, publicado via GitHub Pages. Cobre edição de páginas existentes, adição de conteúdo novo, manutenção do padrão bilíngue PT/EN, atualização dos PDFs de currículo e ajustes de estilo respeitando o sistema de design já estabelecido. Use quando o usuário pedir para editar, atualizar, adicionar ou revisar algo no site pessoal, em index.html, historia.html, blog.html, listas.html ou nos PDFs de cv/.
+description: Manutenção do site pessoal estático (felipiadenildo.github.io) — HTML, CSS e JavaScript puros, sem build e sem framework, publicado via GitHub Pages. Cobre edição de páginas existentes, adição de conteúdo novo, manutenção do padrão bilíngue PT/EN, atualização dos PDFs de currículo e ajustes de estilo respeitando o sistema de design já estabelecido. Use quando o usuário pedir para editar, atualizar, adicionar ou revisar algo no site pessoal, em index.html ou no PDF de cv/.
 when_to_use: Disparar em pedidos como "atualiza meu site", "adiciona uma seção nova na home", "troca o CV que está linkado", "ajusta essa página", "isso está quebrando no modo escuro", "cria uma página nova pro site".
 ---
 
@@ -11,16 +11,13 @@ when_to_use: Disparar em pedidos como "atualiza meu site", "adiciona uma seção
 Repositório: `felipiadenildo/felipiadenildo.github.io`. HTML, CSS e JavaScript puros — sem build step, sem framework, sem bundler. Publicado direto pelo GitHub Pages a partir da branch `main`.
 
 ```
-├── index.html      # home — única página na navegação, currículo e carta embutidos
-├── historia.html   # "minha história" — no ar por URL direta, sem link, noindex
-├── blog.html       # blog — idem
-├── listas.html     # filmes/séries/livros/anime — idem
-├── assets/         # imagens
-├── content/        # JS de comportamento das páginas antigas (render.js, easter-egg.js)
-└── cv/             # os 2 PDFs bilíngues linkados na home (CV e carta)
+├── index.html      # o site inteiro: uma página, CSS e JS inline
+├── assets/         # retrato.jpg
+└── cv/             # o CV bilíngue linkado na página
 ```
 
-Não há template compartilhado entre páginas — cada `.html` é um arquivo independente e completo. Isso tem uma consequência importante: **qualquer elemento repetido entre páginas (nav do topo, footer, fontes) existe duplicado em cada arquivo.** Ao alterar a navegação, um card de estilo ou qualquer coisa "global" que exista em mais de uma página, edite todas as que a contêm — não existe include/partial que propague a mudança sozinho.
+Página única desde 12/2026 (historia, blog, listas, content/ e a carta foram removidos
+por decisão dele). Não crie páginas novas sem conteúdo real para elas.
 
 Rodar localmente, sem instalar nada:
 ```bash
@@ -37,26 +34,31 @@ O site mantém português e inglês na mesma marcação, sem builds separados. V
 
 ## Sistema de design
 
-Não introduza cores, fontes ou espaçamentos novos sem necessidade — o site usa um conjunto fechado de tokens CSS e componentes reutilizáveis, incluindo tema claro/escuro com toggle manual. Ver [reference-design-system.md](reference-design-system.md) para a paleta completa (nas três camadas: claro, escuro automático, escuro forçado pelo toggle), tipografia e classes de componente (`.card`, `.cv-card`, `.accordion`, `.links a`, etc.).
+Não introduza cores, fontes ou espaçamentos novos sem necessidade — o site usa um conjunto fechado de tokens CSS e componentes reutilizáveis, incluindo tema claro/escuro com toggle manual. Ver [reference-design-system.md](reference-design-system.md) para a paleta completa (nas três camadas: claro, escuro automático, escuro forçado pelo toggle), tipografia (as classes de componente ali descritas são da versão anterior a 12/2026).
 
-## Progressive disclosure (accordions)
+## Layout e entradas (desde 12/2026)
 
-Experiência, Formação, Competências, Projetos Acadêmicos e Liderança mostram só o
-cabeçalho (instituição/cargo/data/local) por padrão — a descrição fica atrás de um
-clique, via `<details class="accordion"><summary class="accordion-toggle">...`. Ao
-adicionar uma entrada nova nessas seções, siga esse padrão em vez de deixar texto
-sempre visível. A seção "Sobre" usa uma variante sem cabeçalho (`.readmore-toggle`,
-ícone `+`/`×`) pra continuar o texto corrido.
+Barra fixa no topo só com links de seção, idioma e tema (sem nome, sem botão de CV).
+Grade de 72rem: coluna lateral `.profile` (foto retangular 3:4, nome, formação, cidade,
+e-mail, CV, LinkedIn · GitHub · Blog, idiomas; fixa no desktop se couber na altura) e
+`.content` (até 50rem). Ordem: Sobre, Competências, Experiência, Formação, Pesquisa e
+projetos, Textos (posts do blog em felipiadenildo.github.io/blog, mais recentes primeiro),
+Extensão, Prêmios. Cada item: `.head` com título e `.date` alinhada à direita na mesma
+linha, `.org`, bullets ou `.desc`, `.tools` em texto simples. Sem foto redonda, pílulas,
+caixas coloridas, coluna de datas, frase de efeito, banner, linha de disponibilidade ou
+lista de vagas (decisões dele, 03/12/2026). Frases até 25 palavras, começando pelo que
+importa. O JSON-LD (ProfilePage + Person) repete só fatos visíveis na página.
+Conteúdo vem de `~/Projects/desk/profile/master-content.md`; fato sem fonte lá não entra.
+Ao publicar um post novo no blog, acrescente-o em Textos.
+Ao mudar layout, meça por DOM no Chrome headless (sem screenshot): sem rolagem lateral, e
+a coluna lateral cabe (`scrollHeight + 72 <= innerHeight`) em 1280x720.
 
-## Currículo e carta (cv/)
+## Currículo (cv/)
 
-Só 2 PDFs, ambos bilíngues (inglês e português no mesmo arquivo):
-`cv/felipi-sousa-cv-bilingual.pdf` e `cv/felipi-sousa-carta-bilingual.pdf`. Não há
-mais versões PT/EN separadas nem variante "foco em TI" — foram retiradas de propósito
-em 09/09/2026. Os links desses dois na home não trocam de `href` por idioma (o PDF já
-é bilíngue); não use mais o padrão antigo `data-pdf-pt`/`data-pdf-en`.
+Um PDF bilíngue: `cv/felipi-sousa-cv-bilingual.pdf`. A carta saiu do site em 12/2026
+(decisão dele); o `sync_cvs.sh` do profile ainda copia a carta, e ela não deve voltar.
 
-Os `.tex` fonte vivem em `cv_and_letters/src/` (raiz do projeto, `~/Projects/career`,
+Os `.tex` fonte vivem em `cv_and_letters/src/` (raiz do projeto, `~/Projects/desk/profile`,
 fora deste repo) e os PDFs compilados em `cv_and_letters/dist/`, nomeados com a
 data (`cv-bilingual-AAAA-MM-DD.pdf`). Depois de recompilar, rode `./sync_cvs.sh` na
 raiz do projeto — ele acha o PDF datado mais recente sozinho e copia pra cá com o
@@ -67,7 +69,7 @@ nome estável que os links da home esperam. Os PDFs em si vêm da skill `latex-c
 1. Testou localmente com `python3 -m http.server`?
 2. Alternou entre PT e EN e o conteúdo novo aparece nos dois?
 3. Conferiu modo claro e escuro, incluindo o toggle manual (não só o automático do sistema)?
-4. Se mexeu na navegação (`.topbar`) ou em qualquer elemento repetido, aplicou a mudança em todas as páginas relevantes?
+4. Se mexeu na barra (`.bar`), os links cabem sem cortar no desktop?
 5. Testou o toggle de idioma e o de tema depois de recarregar a página (`localStorage` deve manter as duas preferências)?
 
 Apresente o diff antes de gravar mudanças, especialmente em `index.html` — é a página de entrada usada para recrutadores.
