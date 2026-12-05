@@ -78,8 +78,8 @@ var errs=[];f.onload=function(){var w=f.contentWindow,d=f.contentDocument;w.oner
  r.overflowX=d.documentElement.scrollWidth>w.innerWidth;
  r.imgsBroken=[].slice.call(d.querySelectorAll('img')).filter(function(i){return i.offsetParent&&i.loading!=='lazy'&&!(i.complete&&i.naturalWidth)}).length;
  var av=d.querySelector('.avatar').getBoundingClientRect();r.avatarRound=Math.abs(av.width-av.height)<1&&cs(d.querySelector('.avatar img'),'border-radius')==='50%';
- if(desktop){var sb=side.getBoundingClientRect();r.sideFits=sb.bottom<=w.innerHeight+1;}
- else r.headerShare=Math.round(100*d.querySelector('.toc').getBoundingClientRect().bottom/w.innerHeight);
+ if(desktop){var sb=side.getBoundingClientRect();r.sideFits=sb.bottom<=w.innerHeight+1;r.bioShown=cs(d.querySelector('.bio'),'display')!=='none'&&cs(d.querySelector('.links li.plain'),'display')!=='none';}
+ else { r.bioShown=cs(d.querySelector('.bio'),'display')!=='none'; r.headerShare=Math.round(100*d.querySelector('.toc').getBoundingClientRect().bottom/w.innerHeight); }
  /* cover drawings: every label inside its 640x400 box */
  r.coverTextInside=[].slice.call(d.querySelectorAll('.cover text')).every(function(t){var b=t.getBBox();return b.x>=0&&b.x+b.width<=640&&b.y>=0&&b.y+b.height<=400;});
  var bg=rgb(cs(d.body,'background-color')),pc=function(s){var e=d.querySelector(s);return e&&e.getClientRects().length?rgb(cs(e,'color')):null};
@@ -104,12 +104,12 @@ var errs=[];f.onload=function(){var w=f.contentWindow,d=f.contentDocument;w.oner
 P
 for page in / /pt/; do for t in light dark; do # viewport sizes (page area, without the browser's own bars): phone, tablet, small laptop, and the
 # page area that common laptop screens leave (1366x768 -> ~657 px tall, 1536x864 -> ~750, 1920x1080 -> ~960)
-for s in 390,844 768,1024 1024,600 1280,650 1366,657 1440,790 1536,750 1920,960 2560,1300; do
+for s in 390,844 768,1024 1024,600 1280,650 1310,625 1366,657 1440,790 1536,750 1920,960 2560,1300; do
   w=${s%,*}; h=${s#*,}
   out=$(google-chrome --headless=new --disable-gpu --no-sandbox --hide-scrollbars --window-size=$(( w < 600 ? 600 : w )),$(( h + 120 )) \
     --virtual-time-budget=9000 --dump-dom "http://127.0.0.1:$port/__probe.html?p=$page&t=$t&w=$w&h=$h" 2>/dev/null \
     | grep -o 'data-r="[^"]*"' | sed 's/&quot;/"/g;s/^data-r="//;s/"$//')
-  verdict=$(python3 - "$out" "$w" <<'PY'
+  verdict=$(python3 - "$out" "$w" "$h" <<'PY'
 import json, sys
 try: r = json.loads(sys.argv[1])
 except Exception: print("no result"); raise SystemExit
@@ -119,7 +119,8 @@ problems = [k for k, bad in [
   ("coverText", not r.get("coverTextInside")), ("contrast " + ",".join(r.get("lowContrast", [])), r.get("lowContrast")),
   ("dialog", not r.get("dialogOpens")), ("refFocus", not r.get("refFocusUnderline")), ("errors", r.get("errors")),
   ("active", r.get("active") != "#education"),
-  ("sideFits", desk and not r.get("sideFits")), ("navFits", desk and not r.get("navFits")),
+  ("sideFits", desk and not r.get("sideFits")),
+  ("bioHidden", (not desk or int(sys.argv[3]) >= 560) and not r.get("bioShown")), ("navFits", desk and not r.get("navFits")),
   ("ink", desk and not r.get("inkUnderActive")), ("barTop", desk and r.get("barTop") != 0),
   ("tocSticky", not desk and not r.get("tocSticky")),
   ("justifyGaps", r.get("justifyMax", 0) > 4),
