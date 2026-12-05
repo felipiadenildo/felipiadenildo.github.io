@@ -1,0 +1,220 @@
+---
+/** The whole page: top bar, profile column, and the content sections. Text comes from `c`. */
+import { Picture } from 'astro:assets';
+import type { Content } from '../data/types';
+import { SITE } from '../data/site';
+import { esc, ext, icon, withRefs } from '../lib/text';
+import { hyphenate } from '../lib/hyphenate';
+import Cover from './Cover.astro';
+import avatar from '../assets/avatar.jpg';
+import portrait from '../assets/portrait.jpg';
+
+interface Props {
+  c: Content;
+}
+const { c } = Astro.props;
+const ref = (s: string) => withRefs(s, c.refs);
+// justified running text gets soft hyphens (see site.css)
+const hy = (html: string) => hyphenate(html, c.lang);
+const postImages = import.meta.glob<{ default: ImageMetadata }>('../assets/posts/*.jpg', { eager: true });
+const postImage = (slug: string) => postImages[`../assets/posts/${slug}.jpg`].default;
+
+const contacts = [
+  { icon: 'mail', label: c.contacts.email, href: `mailto:${SITE.email}`, copy: true },
+  { icon: 'file-text', label: c.contacts.cv, href: SITE.cv },
+  { icon: 'linkedin', label: c.contacts.linkedin, href: SITE.linkedin },
+  { icon: 'github', label: c.contacts.github, href: SITE.github },
+  { icon: 'pen-line', label: c.contacts.blog, href: SITE.blog },
+];
+const external = (href: string) => href.startsWith('http');
+const blank = { target: '_blank', rel: 'noopener' };
+---
+
+<a class="skip" href="#main">{c.ui.skip}</a>
+
+<header class="topbar">
+  <div class="bar-in">
+    <a class="brand" href="#top" aria-hidden="true" tabindex="-1">{SITE.name}</a>
+    <nav class="tnav" aria-label={c.ui.sections}>
+      {c.nav.map((n) => <a href={`#${n.id}`}>{n.label}</a>)}
+      <span class="ink" aria-hidden="true"></span>
+    </nav>
+    <div class="controls">
+      <a class="lang" href={c.ui.otherLang.href} hreflang={c.ui.otherLang.hreflang} lang={c.ui.otherLang.hreflang}>{c.ui.otherLang.label}</a>
+      <button class="theme" type="button" aria-label={c.ui.themeToggle} set:html={icon('sun', 'i i-sun') + icon('moon', 'i i-moon')} />
+    </div>
+  </div>
+</header>
+
+<div class="shell" id="top">
+  <aside class="side" aria-label={c.ui.profile}>
+    <div class="side-in">
+      <button class="avatar" type="button" aria-label={c.ui.viewPhoto} aria-haspopup="dialog">
+        <Picture src={avatar} alt={c.ui.photoAlt} widths={[160, 320, 480]} sizes="(width >= 64rem) 17rem, 4.5rem" formats={['avif', 'webp']} loading="eager" fetchpriority="high" />
+      </button>
+      <div class="who">
+        <h1 class="name">{SITE.name}</h1>
+        <p class="role">{c.ui.role}</p>
+      </div>
+      <p class="bio" set:html={c.bioHtml} />
+      <ul class="links">
+        <li class="plain"><Fragment set:html={icon('map-pin')} /><span>{c.place}</span></li>
+        <li class="plain"><Fragment set:html={icon('graduation-cap')} /><span>{c.school}</span></li>
+        {contacts.map((k) => (
+          <li>
+            <Fragment set:html={icon(k.icon)} />
+            <a href={k.href} {...(external(k.href) ? blank : {})}>{k.label}</a>
+            {k.copy && (
+              <button class="copy" type="button" data-copy={SITE.email} aria-label={c.ui.copyEmail} set:html={icon('copy', 'i i-copy') + icon('check', 'i i-ok')} />
+            )}
+          </li>
+        ))}
+      </ul>
+      <p class="updated"><time datetime={SITE.updated}>{c.ui.updated}</time></p>
+      <nav class="toc" aria-label={c.ui.sections}>
+        {c.nav.map((n) => <a href={`#${n.id}`}>{n.label}</a>)}
+      </nav>
+      <div class="foot">
+        <a class="lang" href={c.ui.otherLang.href} hreflang={c.ui.otherLang.hreflang} lang={c.ui.otherLang.hreflang}>{c.ui.otherLang.label}</a>
+        <button class="theme" type="button" aria-label={c.ui.themeToggle} set:html={icon('sun', 'i i-sun') + icon('moon', 'i i-moon')} />
+      </div>
+    </div>
+  </aside>
+
+  <main class="main" id="main">
+    <section class="intro" id="about" aria-label={c.ui.about}>
+      {c.aboutHtml.map((p) => <p set:html={hy(p)} />)}
+    </section>
+
+    <section id="experience" aria-labelledby="experience-h">
+      <h2 id="experience-h">{c.headings.experience}</h2>
+      <ol class="entries">
+        {c.jobs.map((job) => (
+          <li class="entry" id={job.id}>
+            <div class="e-head"><h3 class="e-title" set:html={ref(job.title)} /><span class="when">{job.when}</span></div>
+            <p class="org">{job.where}</p>
+            {job.points && <ul class="pts">{job.points.map((p) => <li set:html={hy(esc(p))} />)}</ul>}
+            {job.tools && <ul class="tools" aria-label={c.ui.tools}>{job.tools.map((t) => <li>{t}</li>)}</ul>}
+            {job.roles && (
+              <div class="subs">
+                {job.roles.map((r) => (
+                  <div class="sub">
+                    <div class="e-head"><h4 class="e-title">{r.title}</h4><span class="when">{r.when}</span></div>
+                    <p class="org">{r.where}</p>
+                    <ul class="pts">{r.points.map((p) => <li set:html={hy(esc(p))} />)}</ul>
+                    <ul class="tools" aria-label={c.ui.tools}>{r.tools.map((t) => <li>{t}</li>)}</ul>
+                  </div>
+                ))}
+              </div>
+            )}
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section id="research" aria-labelledby="research-h">
+      <h2 id="research-h">{c.headings.research}</h2>
+      <ol class="entries">
+        {c.projects.map((p) => (
+          <li class:list={['entry', 'has-thumb', { hl: p.highlight }]} id={p.id}>
+            <Cover kind={p.cover} text={c.covers[p.cover]} />
+            <div class="e-body">
+              <div class="e-head"><h3 class="e-title" set:html={ref(p.title)} />{p.when && <span class="when">{p.when}</span>}</div>
+              <p class="org" set:html={ref(p.org)} />
+              {p.work && <p class="work-title" set:html={ext(p.work.label, p.work.href)} />}
+              <p class="desc" set:html={hy(ref(p.desc))} />
+              <p class="result" set:html={`<strong>${esc(c.ui.result)}</strong> ${hy(esc(p.result))}`} />
+              {p.facts && <ul class="facts">{p.facts.map((f) => <li>{f}</li>)}</ul>}
+              <p class="links-inline" set:html={p.links.map((l) => ext(l.label, l.href)).join(' / ')} />
+              {p.tools.length > 0 && <ul class="tools" aria-label={c.ui.tools}>{p.tools.map((t) => <li>{t}</li>)}</ul>}
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section id="education" aria-labelledby="education-h">
+      <h2 id="education-h">{c.headings.education}</h2>
+      <ol class="entries">
+        {c.studies.map((s) => (
+          <li class="entry">
+            <div class="e-head"><h3 class="e-title">{s.title}</h3><span class="when">{s.when}</span></div>
+            <p class="org" set:html={ref(s.org)} />
+            {s.noteHtml && <p class="desc" set:html={hy(s.noteHtml)} />}
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section id="service" aria-labelledby="service-h">
+      <h2 id="service-h">{c.headings.service}</h2>
+      <ol class="entries">
+        {c.service.map((s) => (
+          <li class="entry">
+            <div class="e-head"><h3 class="e-title">{s.title}</h3><span class="when">{s.when}</span></div>
+            <p class="org" set:html={ref(s.org)} />
+            {s.desc && <p class="desc" set:html={hy(esc(s.desc))} />}
+            {s.descHtml && <p class="desc" set:html={hy(s.descHtml)} />}
+            {s.terms && (
+              <details class="more">
+                <summary>{c.ui.seeTerms}</summary>
+                <ul class="terms">{s.terms.map((t) => <li>{t}</li>)}</ul>
+              </details>
+            )}
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h">{c.headings.skills}</h2>
+      <dl class="skills">
+        {c.skills.map(([group, items]) => (
+          <>
+            <dt>{group}</dt>
+            <dd>{items}</dd>
+          </>
+        ))}
+      </dl>
+    </section>
+
+    <section id="languages" aria-labelledby="languages-h">
+      <h2 id="languages-h">{c.headings.languages}</h2>
+      <ul class="langs">
+        {c.languages.map(([name, level]) => (
+          <li><span class="l-name">{name}</span><span class="l-lvl" set:html={ref(level)} /></li>
+        ))}
+      </ul>
+    </section>
+
+    <section id="awards" aria-labelledby="awards-h">
+      <h2 id="awards-h">{c.headings.awards}</h2>
+      <ul class="awards">
+        {c.awards.map(([name, year]) => (
+          <li><span set:html={ref(name)} /><span class="when">{year}</span></li>
+        ))}
+      </ul>
+    </section>
+
+    <section id="writing" aria-labelledby="writing-h">
+      <h2 id="writing-h">{c.headings.writing}</h2>
+      <ol class="posts">
+        {c.posts.map((p) => (
+          <li>
+            <a class="post" href={`${SITE.blog}${p.slug}/`} {...blank}>
+              <Picture src={postImage(p.slug)} alt={p.alt} widths={[320, 640]} sizes="9rem" formats={['avif', 'webp']} />
+              <span class="p-when">{p.when}</span>
+              <span class="p-title">{p.title} <Fragment set:html={icon('arrow-up-right', 'i i-ext')} /></span>
+            </a>
+          </li>
+        ))}
+      </ol>
+      <p class="all-posts" set:html={ext(c.ui.allPosts, SITE.blog)} />
+    </section>
+  </main>
+</div>
+
+<dialog class="lightbox" aria-label={c.ui.photoAlt}>
+  <Picture src={portrait} alt={c.ui.photoLargeAlt} widths={[600, 1200]} sizes="min(92vw, 30rem)" formats={['avif', 'webp']} />
+  <form method="dialog"><button aria-label={c.ui.closePhoto}>×</button></form>
+</dialog>

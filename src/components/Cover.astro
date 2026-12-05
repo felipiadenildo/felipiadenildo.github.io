@@ -1,0 +1,88 @@
+---
+/**
+ * Project cover, drawn as inline SVG so it follows the palette and the theme.
+ * One layout for all: kicker, one key figure with a caption on the left, and a thin-line
+ * schematic of how the project works on the right. viewBox 640x400.
+ */
+import type { CoverKind, CoverText } from '../data/types';
+
+interface Props {
+  kind: CoverKind;
+  text: CoverText;
+}
+const { kind, text } = Astro.props;
+const figureSize = text.figure.length <= 3 ? 128 : 84;
+const gatos = { cx: 485, cy: 200, r: 105 };
+// Long labels (Portuguese) get a smaller size so they stay inside the drawing.
+const small = text.steps.some((s) => s.length > (kind === 'thesis' ? 12 : 8));
+const step = (accent = false) => ['c-step', { 'is-accent': accent, 'is-small': small }];
+---
+
+<figure class="thumb cover">
+  <svg viewBox="0 0 640 400" role="img" aria-label={text.label} xmlns="http://www.w3.org/2000/svg">
+    <rect width="640" height="400" class="c-bg" />
+    <line x1="330" y1="40" x2="330" y2="360" class="c-rule" />
+    <text x="40" y="70" class="c-kicker">{text.kicker}</text>
+    <text x="36" y="238" class="c-figure" font-size={figureSize}>{text.figure}</text>
+    {text.caption.map((line, i) => <text x="40" y={290 + i * 34} class="c-caption">{line}</text>)}
+
+    {kind === 'thesis' && (
+      <g>
+        <line x1="380" y1="80" x2="380" y2="320" class="c-line" />
+        {text.steps.map((label, i) => {
+          const y = 80 + i * 80;
+          const last = i === text.steps.length - 1;
+          return (
+            <g>
+              <circle cx="380" cy={y} r="11" class={last ? 'c-dot is-accent' : 'c-dot'} />
+              <text x="408" y={y + 9} class:list={step(last)}>{label}</text>
+            </g>
+          );
+        })}
+      </g>
+    )}
+
+    {kind === 'gatos' && (
+      <g>
+        <circle cx={gatos.cx} cy={gatos.cy} r={gatos.r} class="c-line" fill="none" />
+        <circle cx={gatos.cx} cy={gatos.cy - gatos.r} r="9" class="c-dot" />
+        <circle cx={gatos.cx + 91} cy={gatos.cy + 52} r="9" class="c-dot" />
+        <circle cx={gatos.cx - 91} cy={gatos.cy + 52} r="11" class="c-dot is-accent" />
+        <text x={gatos.cx} y={gatos.cy - gatos.r - 24} class:list={step()} text-anchor="middle">{text.steps[0]}</text>
+        <text x={gatos.cx + 91} y={gatos.cy + 100} class:list={step()} text-anchor="middle">{text.steps[1]}</text>
+        <text x={gatos.cx - 91} y={gatos.cy + 100} class:list={step(true)} text-anchor="middle">{text.steps[2]}</text>
+      </g>
+    )}
+
+    {kind === 'memoria' && (
+      <g>
+        {[
+          [400, 80, 168],
+          [570, 80, 168],
+          [485, 330, 232],
+        ].map(([x, y, to], i) => (
+          <g>
+            <line x1={x} y1={y + 14} x2="485" y2={to} class="c-line" />
+            <circle cx={x} cy={y + 14} r="7" class="c-dot" />
+            <text x={x} y={y < 200 ? y - 4 : y + 44} class="c-step is-small" text-anchor="middle">{text.steps[i + 1]}</text>
+          </g>
+        ))}
+        <rect x="420" y="168" width="130" height="64" rx="8" class="c-box" />
+        <text x="485" y="210" class="c-step is-accent" text-anchor="middle">{text.steps[0]}</text>
+      </g>
+    )}
+
+    {kind === 'law' && (
+      <g>
+        <rect x="372" y="70" width="226" height="260" rx="12" class="c-window" />
+        <line x1="372" y1="104" x2="598" y2="104" class="c-line" />
+        {[0, 1, 2].map((i) => <circle cx={390 + i * 16} cy="87" r="4" class="c-fill-line" />)}
+        <rect x="394" y="128" width="150" height="16" rx="4" class="c-fill-ink" />
+        <rect x="394" y="156" width="120" height="10" rx="4" class="c-fill-line" />
+        <rect x="394" y="174" width="138" height="10" rx="4" class="c-fill-line" />
+        <rect x="394" y="200" width="84" height="28" rx="14" class="c-fill-accent" />
+        {[0, 1, 2].map((i) => <rect x={394 + i * 66} y="256" width="54" height="50" rx="6" class="c-card" />)}
+      </g>
+    )}
+  </svg>
+</figure>

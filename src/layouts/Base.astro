@@ -1,0 +1,79 @@
+---
+import '@fontsource-variable/inter/opsz.css';
+import '../styles/site.css';
+import type { Content } from '../data/types';
+import { SITE } from '../data/site';
+
+interface Props {
+  c: Content;
+}
+const { c } = Astro.props;
+const url = new URL(c.path, SITE.url).href;
+const alternates = [
+  { hreflang: 'en', href: new URL('/', SITE.url).href },
+  { hreflang: 'pt-BR', href: new URL('/pt/', SITE.url).href },
+  { hreflang: 'x-default', href: new URL('/', SITE.url).href },
+];
+const ogImage = new URL('/og.jpg', SITE.url).href;
+
+// Structured data for search engines: who this page is about.
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  '@id': `${SITE.url}/#person`,
+  name: SITE.name,
+  alternateName: SITE.shortName,
+  url: `${SITE.url}/`,
+  image: ogImage,
+  jobTitle: c.lang === 'pt' ? 'Engenheiro de Computação' : 'Computer Engineer',
+  email: `mailto:${SITE.email}`,
+  address: { '@type': 'PostalAddress', addressLocality: 'São Carlos', addressRegion: 'SP', addressCountry: 'BR' },
+  alumniOf: { '@type': 'CollegeOrUniversity', name: 'Universidade de São Paulo', url: 'https://www5.usp.br' },
+  sameAs: [SITE.linkedin, SITE.github, SITE.blog],
+};
+---
+
+<!doctype html>
+<html lang={c.htmlLang} data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{c.title}</title>
+    <meta name="description" content={c.description} />
+    <meta name="author" content={SITE.name} />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="canonical" href={url} />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={c.title} />
+    <meta property="og:description" content={c.description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content={c.lang === 'pt' ? 'pt_BR' : 'en_US'} />
+    <meta property="profile:first_name" content="Felipi" />
+    <meta property="profile:last_name" content="Adenildo Soares Sousa" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json" set:html={JSON.stringify(person)} />
+
+    <!-- Theme before first paint: saved choice, otherwise light. -->
+    <script is:inline>
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <slot />
+    <script>
+      import '../scripts/site.ts';
+    </script>
+  </body>
+</html>
